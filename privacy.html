@@ -1,0 +1,1286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="no-referrer" />
+
+  <title>Privacy · GOOD LIFE CA</title>
+  <meta name="description" content="Southern California Music, Shows &amp; Coastal Culture" />
+  <link rel="canonical" href="https://goodlifeca.com/privacy.html" />
+  <meta property="og:site_name" content="GOOD LIFE CA" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Privacy · GOOD LIFE CA" />
+  <meta property="og:description" content="Southern California Music, Shows &amp; Coastal Culture" />
+  <meta property="og:url" content="https://goodlifeca.com/privacy.html" />
+  <meta property="og:image" content="https://goodlifeca.com/assets/og/home.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Privacy · GOOD LIFE CA" />
+  <meta name="twitter:description" content="Southern California Music, Shows &amp; Coastal Culture" />
+  <meta name="twitter:image" content="https://goodlifeca.com/assets/og/home.png" />
+
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon.png" />
+  <link rel="alternate" type="application/rss+xml" title="GOOD LIFE CA" href="feed.xml" />
+  <style>
+:root {
+  --bg: #f2efe6;
+  --paper: #fffdf9;
+  --ink: #0d0d0d;
+  --muted: #524f48;
+  --rule: #d5cfc1;
+  --accent: #e85d04;
+  --accent-dark: #c44900;
+  --display: "DIN Condensed", "Arial Narrow", "Impact", "Helvetica Neue", sans-serif;
+  --mono: "SF Mono", Menlo, Monaco, Consolas, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.58;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent-dark); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+
+.preview-banner {
+  background: #f5c542;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 7px 16px;
+  text-align: center;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--ink);
+}
+.dateline-bar {
+  background: var(--ink);
+  color: #e9e4d7;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 8px 0;
+}
+.dateline-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+header.masthead {
+  background: var(--paper);
+  border-bottom: 3px solid var(--ink);
+  padding: 20px 0 18px;
+}
+.masthead-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.brand img {
+  display: block;
+  height: 54px;
+  width: auto;
+}
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 100%;
+  align-items: center;
+  gap: 20px;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  font-weight: 700;
+}
+nav.top-nav a {
+  color: var(--ink);
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+nav.top-nav a:hover {
+  text-decoration: none;
+  border-bottom-color: var(--accent);
+}
+nav.top-nav a.nav-cta {
+  background: var(--ink);
+  color: #fff;
+  padding: 7px 12px;
+  border: 2px solid var(--ink);
+}
+nav.top-nav a.nav-cta:hover {
+  background: var(--accent);
+  border-color: var(--ink);
+}
+
+main { padding: 30px 0 60px; }
+
+.kicker {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+.badge {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  padding: 2px 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  border: 1px solid var(--ink);
+}
+.badge-green { background: #d8f3dc; color: #1b4332; }
+.badge-yellow { background: #ffea9f; color: #5c3d00; }
+.badge-draft { background: #e6e1d3; color: #2b2924; }
+
+.hero {
+  background: var(--ink);
+  color: #f6f3eb;
+  border: 2px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--accent);
+  padding: 34px 36px;
+  margin-bottom: 26px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: end;
+}
+.hero .kicker { color: #ff8c42; }
+.hero h1 {
+  font-family: var(--display);
+  font-size: clamp(2.2rem, 4.4vw, 3.35rem);
+  line-height: 0.96;
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+  margin: 10px 0 14px;
+}
+.hero h1 a { color: #fff; }
+.hero h1 a:hover { color: #ff8c42; text-decoration: none; }
+.hero p {
+  color: #d6d1c4;
+  font-size: 1.03rem;
+  max-width: 660px;
+  margin: 0 0 20px;
+}
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: #b8b2a3;
+}
+.btn-zine {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 9px 15px;
+  border: 2px solid #fff;
+}
+.btn-zine:hover {
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+}
+.hero-stamp {
+  width: 84px;
+  height: 84px;
+  border: 2px solid #3a3832;
+  display: block;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 22px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--ink);
+}
+.filter-pill {
+  background: var(--paper);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding: 6px 11px;
+  cursor: pointer;
+}
+.filter-pill.active, .filter-pill:hover {
+  background: var(--ink);
+  color: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.card {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  padding: 20px 20px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+.card-kicker {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  color: var(--accent-dark);
+  min-height: 1.2em;
+}
+.card h2 {
+  font-family: var(--display);
+  font-size: 1.65rem;
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  margin: 8px 0 10px;
+}
+.card h2 a { color: var(--ink); }
+.card h2 a:hover { color: var(--accent-dark); text-decoration: none; }
+.card p {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+.card-foot {
+  border-top: 1px solid var(--rule);
+  padding-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.badge-row { display: flex; gap: 5px; flex-wrap: wrap; }
+
+article.post {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+  padding: 36px 40px;
+  max-width: 780px;
+  margin: 0 auto;
+}
+article.post h1 {
+  font-family: var(--display);
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  line-height: 0.98;
+  text-transform: uppercase;
+  letter-spacing: 0.015em;
+  margin: 10px 0 12px;
+}
+article.post h2 {
+  font-family: var(--display);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin-top: 28px;
+  margin-bottom: 8px;
+  font-size: 1.65rem;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 4px;
+}
+article.post h3 {
+  font-family: var(--mono);
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 22px;
+}
+article.post hr {
+  border: 0;
+  border-top: 2px solid var(--ink);
+  margin: 18px 0 22px;
+}
+article.post blockquote {
+  border-left: 4px solid var(--accent);
+  background: var(--bg);
+  margin: 20px 0;
+  padding: 12px 18px;
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+article.post code {
+  font-family: var(--mono);
+  font-size: 0.85em;
+  background: var(--bg);
+  padding: 2px 5px;
+  border: 1px solid var(--rule);
+}
+.meta {
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+.callout {
+  background: var(--ink);
+  color: #f6f3eb;
+  border: 2px solid var(--ink);
+  padding: 18px 20px;
+  margin-top: 30px;
+  font-size: 0.92rem;
+}
+.callout a { color: #ff8c42; font-weight: 700; }
+.embed-box {
+  margin: 18px 0 22px;
+  border: 2px solid var(--ink);
+  background: var(--ink);
+  overflow: hidden;
+}
+.embed-yt {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+}
+.embed-yt iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.embed-sp iframe {
+  display: block;
+  width: 100%;
+  height: 152px;
+  border: 0;
+}
+.share-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+  padding: 14px 16px;
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 0.76rem;
+}
+.share-bar a {
+  background: var(--ink);
+  color: #fff;
+  padding: 7px 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.share-bar a:hover {
+  background: var(--accent);
+  text-decoration: none;
+}
+.dispatch-box {
+  margin-top: 34px;
+  background: var(--ink);
+  color: #f6f3eb;
+  border: 2px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--accent);
+  padding: 26px 28px;
+}
+.dispatch-box h2 {
+  font-family: var(--display);
+  font-size: 1.95rem;
+  line-height: 1;
+  text-transform: uppercase;
+  margin: 6px 0 8px;
+  color: #fff;
+  border: 0;
+  padding: 0;
+}
+.dispatch-box p {
+  color: #d6d1c4;
+  margin: 0 0 16px;
+  font-size: 0.94rem;
+}
+.dispatch-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.dispatch-form input {
+  flex: 1 1 240px;
+  padding: 11px 13px;
+  border: 2px solid #fff;
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.84rem;
+}
+.dispatch-form button {
+  background: var(--accent);
+  color: #fff;
+  border: 2px solid #fff;
+  padding: 11px 18px;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+.dispatch-form button:hover {
+  background: #fff;
+  color: var(--ink);
+}
+
+form.intake label {
+  display: block;
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 16px 0 6px;
+}
+form.intake input, form.intake select, form.intake textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid var(--ink);
+  background: #fff;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+form.intake button {
+  margin-top: 18px;
+  background: var(--ink);
+  color: #fff;
+  border: 2px solid var(--ink);
+  padding: 12px 22px;
+  font-family: var(--mono);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+form.intake button:hover {
+  background: var(--accent);
+}
+
+footer.site-footer {
+  border-top: 3px solid var(--ink);
+  background: var(--paper);
+  padding: 26px 0 40px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.footer-mark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.footer-mark img {
+  width: 36px;
+  height: 36px;
+  display: block;
+}
+
+/* Newsletter & Zine Spread Components */
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+.dispatch-status {
+  margin-top: 10px;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  min-height: 1.2em;
+}
+.dispatch-status.is-ok { color: #9ef0b5; }
+.dispatch-status.is-err { color: #ff9f87; }
+.dispatch-status.is-light-ok { color: #1b4332; }
+.dispatch-status.is-light-err { color: #a4161a; }
+
+.article-dispatch {
+  margin-top: 28px;
+  background: var(--ink);
+  color: #f6f3eb;
+  border: 2px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--accent);
+  padding: 22px 24px;
+}
+.article-dispatch h2 {
+  font-family: var(--display);
+  font-size: 1.65rem;
+  line-height: 1.02;
+  color: #fff;
+  border: 0;
+  margin: 6px 0 8px;
+  padding: 0;
+}
+.article-dispatch p {
+  color: #d6d1c4;
+  font-size: 0.92rem;
+  margin: 0 0 14px;
+}
+
+.footer-dispatch {
+  border-top: 3px solid var(--ink);
+  background: var(--ink);
+  color: #f6f3eb;
+  padding: 24px 0;
+}
+.footer-dispatch-inner {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 22px;
+  align-items: center;
+}
+.footer-dispatch h2 {
+  font-family: var(--display);
+  font-size: 1.7rem;
+  line-height: 1;
+  text-transform: uppercase;
+  margin: 4px 0 6px;
+  color: #fff;
+}
+.footer-dispatch p {
+  margin: 0;
+  color: #d6d1c4;
+  font-size: 0.9rem;
+}
+
+.nl-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 22px 0 30px;
+}
+.nl-pillar {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  padding: 18px 18px 16px;
+}
+.nl-pillar-num {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent-dark);
+}
+.nl-pillar h3 {
+  font-family: var(--display);
+  font-size: 1.45rem;
+  line-height: 1.04;
+  text-transform: uppercase;
+  margin: 6px 0 6px;
+}
+.nl-pillar p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.nl-viewer-shell {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 7px 7px 0 var(--ink);
+  margin: 0 0 34px;
+}
+.nl-viewer-bar {
+  background: var(--ink);
+  color: #e9e4d7;
+  padding: 12px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.nl-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.nl-tab {
+  background: transparent;
+  color: #e9e4d7;
+  border: 1px solid #524f48;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 6px 11px;
+  cursor: pointer;
+}
+.nl-tab.active, .nl-tab:hover {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.nl-viewer-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.nl-viewer-btn {
+  background: #22201d;
+  color: #fff;
+  border: 1px solid #524f48;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding: 6px 10px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.nl-viewer-btn:hover {
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+}
+.nl-pane { padding: 28px 32px; }
+.nl-pane[hidden] { display: none; }
+.nl-iframe-wrap {
+  background: #e5e0d4;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+.nl-iframe-wrap iframe {
+  width: 640px;
+  max-width: 100%;
+  height: 780px;
+  border: 2px solid var(--ink);
+  background: var(--bg);
+}
+.nl-iframe-wrap.is-mobile iframe {
+  width: 375px;
+  height: 740px;
+}
+.nl-plain-pre {
+  margin: 0;
+  padding: 22px;
+  background: #171614;
+  color: #f2efe6;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  border: 2px solid var(--ink);
+}
+
+/* Zine Spread Typography & Blocks */
+.zine-spread-head {
+  border-bottom: 3px solid var(--ink);
+  padding-bottom: 16px;
+  margin-bottom: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.zine-issue-stamp {
+  background: var(--accent);
+  color: #fff;
+  border: 2px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+.zine-sec-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--display);
+  font-size: 1.75rem;
+  line-height: 1.04;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  border-bottom: 3px solid var(--ink);
+  padding-bottom: 6px;
+  margin: 30px 0 16px;
+}
+.zine-sec-num {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 4px 8px;
+}
+.zine-subhead {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--accent-dark);
+  margin: 18px 0 6px;
+}
+.zine-list {
+  padding-left: 20px;
+  margin: 10px 0 18px;
+}
+.zine-list li { margin-bottom: 7px; }
+.zine-rule {
+  border: 0;
+  border-top: 2px dashed var(--rule);
+  margin: 22px 0;
+}
+
+.ticket-stub {
+  display: grid;
+  grid-template-columns: 132px 1fr;
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  margin: 0 0 14px;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.ticket-stub:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+.ticket-left {
+  background: var(--ink);
+  color: var(--paper);
+  border-right: 2px dashed #ff8c42;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+}
+.ticket-day {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #ff8c42;
+  text-transform: uppercase;
+}
+.ticket-date {
+  font-family: var(--display);
+  font-size: 1.75rem;
+  line-height: 1;
+  color: #fff;
+  text-transform: uppercase;
+}
+.ticket-city {
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  color: #d6d1c4;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.ticket-right {
+  padding: 16px 18px;
+}
+.ticket-artist {
+  font-family: var(--display);
+  font-size: 1.55rem;
+  line-height: 1.04;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.ticket-venue {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 4px 0 8px;
+}
+.ticket-access {
+  display: inline-block;
+  border: 1px solid var(--ink);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 0.66rem;
+  padding: 1px 6px;
+  margin-left: 6px;
+}
+.ticket-note {
+  margin: 0 0 11px;
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+.ticket-cta {
+  display: inline-block;
+  background: var(--ink);
+  color: #fff;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 7px 12px;
+}
+.ticket-cta:hover {
+  background: var(--accent);
+  text-decoration: none;
+}
+
+.cut-card {
+  border: 2px solid var(--ink);
+  background: var(--bg);
+  padding: 18px 20px;
+  margin: 0 0 14px;
+}
+.cut-meta {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+}
+.cut-title {
+  font-family: var(--display);
+  font-size: 1.6rem;
+  line-height: 1.04;
+  text-transform: uppercase;
+  margin: 4px 0 8px;
+}
+.cut-note { margin: 0 0 12px; font-size: 0.94rem; }
+.cut-cta {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  border: 2px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 7px 13px;
+}
+.cut-cta:hover {
+  background: var(--ink);
+  text-decoration: none;
+}
+
+.feature-card {
+  background: var(--ink);
+  color: #f6f3eb;
+  border: 2px solid var(--ink);
+  border-left: 6px solid var(--accent);
+  padding: 20px 22px;
+  margin: 14px 0 18px;
+}
+.feature-title {
+  font-family: var(--display);
+  font-size: 1.75rem;
+  line-height: 1.02;
+  text-transform: uppercase;
+  color: #fff;
+  margin: 6px 0 10px;
+}
+.feature-card p { color: #d6d1c4; margin: 0 0 14px; font-size: 0.94rem; }
+
+.sponsor-card {
+  border: 2px dashed var(--ink);
+  background: var(--paper);
+  padding: 15px 18px;
+  margin: 18px 0;
+}
+.sponsor-label {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.sponsor-card p { margin: 0 0 8px; font-size: 0.92rem; }
+
+.prompt-card {
+  border: 2px solid var(--ink);
+  background: var(--bg);
+  padding: 20px 22px;
+  margin: 24px 0 10px;
+}
+.prompt-q {
+  font-family: var(--display);
+  font-size: 1.65rem;
+  line-height: 1.06;
+  text-transform: uppercase;
+  margin: 6px 0 8px;
+}
+.prompt-btn {
+  display: inline-block;
+  background: var(--paper);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 8px 14px;
+}
+.prompt-btn:hover {
+  background: var(--ink);
+  color: #fff;
+  text-decoration: none;
+}
+
+.archive-shelf {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 14px;
+}
+.archive-card {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.archive-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+.archive-card h3 {
+  font-family: var(--display);
+  font-size: 1.6rem;
+  line-height: 1.04;
+  text-transform: uppercase;
+  margin: 8px 0 8px;
+}
+.archive-card h3 a { color: var(--ink); }
+.archive-card h3 a:hover { color: var(--accent-dark); text-decoration: none; }
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+@media (max-width: 820px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-stamp { display: none; }
+  .footer-dispatch-inner { grid-template-columns: 1fr; }
+  .nl-pillars { grid-template-columns: 1fr; }
+  .archive-shelf { grid-template-columns: 1fr; }
+}
+@media (max-width: 580px) {
+  .grid { grid-template-columns: 1fr; }
+  article.post { padding: 24px 20px; }
+  .hero { padding: 24px 20px; }
+  .ticket-stub { grid-template-columns: 1fr; }
+  .ticket-left { border-right: 0; border-bottom: 2px dashed #ff8c42; align-items: flex-start; text-align: left; }
+  .nl-pane { padding: 20px 16px; }
+}
+
+@media print {
+  body { background: #fff; color: #000; }
+  .preview-banner, .dateline-bar, header.masthead, .footer-dispatch, footer.site-footer,
+  .nl-viewer-bar, .article-dispatch, .share-bar, .callout, .no-print { display: none !important; }
+  .wrap { max-width: 100%; padding: 0; }
+  article.post, .nl-viewer-shell { box-shadow: none; border: 2px solid #000; padding: 18px; }
+  .ticket-stub, .cut-card, .feature-card, .prompt-card { break-inside: avoid; }
+}
+
+.skip-link { position:absolute; left:16px; top:-80px; z-index:100; background:#fff; color:#0d0d0d; padding:12px; }
+.skip-link:focus { top:12px; }
+:focus-visible { outline:3px solid #c1121f; outline-offset:4px; }
+.shop-hero { display:grid; grid-template-columns:1.15fr 1fr; gap:32px; align-items:center; padding:48px 0; border-bottom:2px solid var(--ink); }
+.shop-hero h1 { font-size:clamp(3rem,7vw,6rem); line-height:.98; margin:16px 0; }
+.shop-mark { background:#fff;border:2px solid #0d0d0d; padding:36px; display:grid; place-items:center; min-height:240px; }
+.shop-mark img { max-width:100%; height:auto; }
+.shop-button { display:inline-block; background:#c1121f; color:#fff; border:2px solid #0d0d0d; padding:14px 22px; font-weight:800; text-decoration:none; margin:12px 0; }
+.shop-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; margin:32px 0; }
+.shop-card { border:2px solid #0d0d0d; padding:20px; min-width:0; }
+.shop-card img { display:block; width:100%; aspect-ratio:1; object-fit:contain; }
+.shop-details { margin:32px 0; max-width:760px; }
+.shop-details summary { cursor:pointer; padding:16px 0; font-weight:700; }
+.shop-details details { border-bottom:1px solid #aaa; }
+.shop-grid p, .shop-details p { font-size:1rem; }
+@media(max-width:700px) { .shop-hero, .shop-grid { grid-template-columns:1fr; } .shop-hero { padding:28px 0; gap:20px; } .shop-mark { min-height:180px; padding:24px; } }
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="dateline-bar">
+    <div class="wrap dateline-inner">
+      <span>SOUTHERN CALIFORNIA · LONG BEACH TO SAN DIEGO</span>
+      <span>INDEPENDENT MUSIC &amp; COASTAL CULTURE</span>
+    </div>
+  </div>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead-top">
+        <div class="brand-lockup">
+          <a class="brand" href="index.html"><img src="assets/brand/good-life-boxed-ca.png" alt="GOOD LIFE CA" /></a>
+        </div>
+        <nav class="top-nav">
+          <a href="index.html">Dispatches</a>
+          <a href="shows.html">Shows</a>
+          <a href="newsletter.html">Newsletter</a>
+          <a href="directory.html">Directory</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="https://www.instagram.com/thegoodlifepub/" target="_blank" rel="noopener">IG</a>
+          <a href="feed.xml">RSS</a>
+          <a class="nav-cta" href="submit.html">Submit / Tip</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main-content" tabindex="-1">
+    <article class="post"><div class="kicker">GOOD LIFE CA</div><h1>Privacy &amp; email choices</h1>
+    <p>Updated December 5, 2026. Contact <a href="mailto:hello@goodlifeca.com">hello@goodlifeca.com</a> with a privacy question or request.</p>
+    <h2>Email</h2><p>When you subscribe, we collect your email address, chosen topics, signup source and confirmation or unsubscribe status. We may record the referring site and campaign labels to understand where signups come from. Confirm your email before receiving subscribed updates. Change your choices or unsubscribe using the links in our emails. Reporting contacts are kept separate from subscribers.</p>
+    <h2>Site traffic and embedded players</h2><p>We use Cloudflare Web Analytics and may use first-party aggregate page and outbound-link counts to understand readership. Campaign labels and referring site names can be included. The site does not require an analytics cookie. Hosting and service providers may process connection information such as IP addresses to deliver and protect their services. YouTube and Spotify players connect to those services when loaded and follow their providers' privacy practices.</p>
+    <h2>Shop orders</h2><p>Fourthwall handles checkout and order fulfillment under its own <a href="https://fourthwall.com/legal/privacy-policy" rel="noopener">privacy policy</a>. Order information is used to process and support your purchase. Shop email choices are separate from the publication's editorial newsletter. Review the announcements checkbox at checkout to choose whether to receive shop updates.</p>
+    <h2>Submissions and private uploads</h2><p>Email submissions and invited media are used for reporting and source correspondence. An upload is not automatic permission to publish or sell your material. Keep personal invite links private. Analytics is disabled on the upload page.</p>
+    <h2>Your requests</h2><p>Email us to ask about access, correction or deletion of information you supplied. We retain subscription and suppression records as needed to honor email choices and prevent unwanted sends, and reporting or order records where needed for their purpose or applicable obligations.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-mark">
+        <img src="assets/brand/skunk-gl-square.png" alt="GL Monogram" />
+        <div>
+          <strong>GOOD LIFE CA</strong> - Music and coastal culture.<br />
+          <span>No pay-to-play. Good records in small rooms.</span>
+        </div>
+      </div>
+      <div class="meta">
+        <a href="shows.html">Shows</a> · <a href="newsletter.html">Newsletter</a> · <a href="about.html">About</a> · <a href="https://www.instagram.com/thegoodlifepub/" target="_blank" rel="noopener">@thegoodlifepub</a> · <a href="submit.html">Submit</a> · <a href="directory.html">Directory</a> · <a href="feed.xml">RSS</a> · <a href="shop.html">Shop</a> · <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function() {
+    const CFG = {"endpoint": "https://api.goodlifeca.com/api/v1/subscribe", "editorialEmail": "hello@goodlifeca.com"};
+    const forms = document.querySelectorAll('.gl-subscribe-form');
+    if (!forms.length) return;
+    forms.forEach(function(form) {
+      const statusEl = form.nextElementSibling && form.nextElementSibling.classList.contains('dispatch-status')
+        ? form.nextElementSibling
+        : null;
+      const isLight = form.getAttribute('data-surface') === 'light';
+      function setStatus(msg, ok, htmlMode) {
+        if (!statusEl) return;
+        statusEl.className = 'dispatch-status ' + (ok ? (isLight ? 'is-light-ok' : 'is-ok') : (isLight ? 'is-light-err' : 'is-err'));
+        if (htmlMode) statusEl.innerHTML = msg;
+        else statusEl.textContent = msg;
+      }
+      const topics = Array.from(form.querySelectorAll('input[name="preferences"]'));
+      topics.forEach(function(input) {
+        input.addEventListener('change', function() {
+          if (input.value === 'all' && input.checked) topics.forEach(function(x) { if (x !== input) x.checked = false; });
+          else if (input.checked) topics.forEach(function(x) { if (x.value === 'all') x.checked = false; });
+        });
+      });
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        const emailInput = form.querySelector('input[name="email"]');
+        const hpInput = form.querySelector('input[name="hp"]');
+        const btn = form.querySelector('button[type="submit"]');
+        const email = (emailInput && emailInput.value || '').trim();
+        const hp = (hpInput && hpInput.value || '').trim();
+        const source = form.getAttribute('data-source') || 'site';
+        const preferences = topics.filter(function(x) { return x.checked; }).map(function(x) { return x.value; });
+        if (!preferences.length) { setStatus('Choose at least one email option.', false, false); return; }
+
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          setStatus('Enter a valid email address so we know where to send Thursdays.', false, false);
+          if (emailInput) emailInput.focus();
+          return;
+        }
+
+        if (CFG.endpoint) {
+          const origLabel = btn ? btn.textContent : '';
+          if (btn) { btn.disabled = true; btn.textContent = 'Joining...'; }
+          try {
+            const res = await fetch(CFG.endpoint, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ email: email, source: source, preferences: preferences, hp: hp, referrer: (function() { try { return document.referrer ? new URL(document.referrer).origin : ''; } catch(e) { return ''; } })() })
+            });
+            const data = await res.json().catch(function() { return {}; });
+            if (res.ok && data.ok) {
+              setStatus(data.message || 'You are on the list. Check your inbox.', true, false);
+              form.reset();
+            } else {
+              setStatus(data.message || 'Could not complete signup right now. Try again or email ' + CFG.editorialEmail + '.', false, false);
+            }
+          } catch (err) {
+            setStatus('Signup server unreachable. Email ' + CFG.editorialEmail + ' to join the Thursday dispatch.', false, false);
+          } finally {
+            if (btn) { btn.disabled = false; btn.textContent = origLabel; }
+          }
+          return;
+        }
+
+        // Static-site graceful fallback when API endpoint is not yet connected
+        const subj = '[Good Life CA] Add me to the Weekly Dispatch';
+        const body = 'Please add ' + email + ' to Good Life CA emails. Choices: ' + preferences.join(', ') + '\nSource: ' + source;
+        const mailto = 'mailto:' + CFG.editorialEmail + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+        setStatus(
+          'Opening your mail app to confirm <strong>' + email.replace(/[<>&"]/g, '') + '</strong> — or <a href="' + mailto + '" style="color:inherit;text-decoration:underline;">click here to send manually</a>.',
+          true,
+          true
+        );
+        window.location.href = mailto;
+      });
+    });
+  })();
+  </script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{&quot;token&quot;: &quot;56e4460d905644eba0bc9062433f554d&quot;}'></script>
+  <script>
+  (function() {
+    try {
+      var host = window.location.hostname || '';
+      if (host === 'localhost' || host === '127.0.0.1') return;
+      if (window.localStorage && localStorage.getItem("gl_analytics_ignore") === '1') return;
+      var params = new URLSearchParams(window.location.search || '');
+      var attr = {};
+      try { attr = JSON.parse(sessionStorage.getItem('gl_attr') || '{}') || {}; } catch(e) { attr = {}; }
+      ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k) {
+        var v = (params.get(k) || '').trim();
+        if (v) attr[k] = v.slice(0, 60);
+      });
+      if (!attr.referrer_host && document.referrer) {
+        try {
+          var rh = new URL(document.referrer).hostname.toLowerCase();
+          if (rh && rh !== host.toLowerCase()) attr.referrer_host = rh.slice(0, 80);
+        } catch(e) {}
+      }
+      try { sessionStorage.setItem('gl_attr', JSON.stringify(attr)); } catch(e) {}
+
+      var suffix = [];
+      if (attr.utm_source) suffix.push('src=' + attr.utm_source);
+      if (attr.utm_medium) suffix.push('med=' + attr.utm_medium);
+      if (attr.utm_campaign) suffix.push('cmp=' + attr.utm_campaign);
+      if (suffix.length) {
+        document.querySelectorAll('.gl-subscribe-form').forEach(function(f) {
+          var base = f.getAttribute('data-source') || 'site';
+          if (base.indexOf('|') === -1) f.setAttribute('data-source', base + '|' + suffix.join('&'));
+        });
+      }
+
+      var ep = "https://api.goodlifeca.com/api/v1/metrics/event";
+      function send(ev) {
+        if (ep && navigator.sendBeacon) {
+          try {
+            navigator.sendBeacon(ep, new Blob([JSON.stringify(ev)], { type: 'application/json' }));
+          } catch(e) {}
+        }
+        if (window.goatcounter && typeof window.goatcounter.count === 'function' && ev.type !== 'pageview') {
+          try { window.goatcounter.count({ path: ev.type + '/' + (ev.category || 'outbound') + '/' + (ev.dest_host || ''), event: true }); } catch(e) {}
+        }
+      }
+
+      send({
+        type: 'pageview',
+        path: window.location.pathname || '/',
+        utm_source: attr.utm_source || '',
+        utm_medium: attr.utm_medium || '',
+        utm_campaign: attr.utm_campaign || '',
+        referrer_host: attr.referrer_host || ''
+      });
+
+      document.addEventListener('click', function(e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        if (a.classList.contains('story-download') || a.hasAttribute('download')) {
+          send({ type: 'story_download', path: window.location.pathname || '/', dest_host: host, category: 'story_download', utm_source: attr.utm_source || '', utm_medium: attr.utm_medium || '', utm_campaign: attr.utm_campaign || '' });
+          return;
+        }
+        if (!/^https?:\/\//i.test(href)) return;
+        try {
+          var u = new URL(href);
+          if (u.hostname.toLowerCase() === host.toLowerCase()) return;
+          var dh = u.hostname.toLowerCase();
+          var cat = 'outbound';
+          if (/spotify|youtube|youtu\.be|bandcamp|apple\.com|soundcloud/i.test(dh)) cat = 'listen';
+          else if (/instagram|facebook|tiktok|x\.com|twitter/i.test(dh)) cat = 'social';
+          else if (/ticket|dice\.fm|eventbrite|axs\.com|seetickets|tixr|wayfarer|observatory|bellyup|holdingcompany|musicbox/i.test(dh)) cat = 'tickets';
+          else if ((window.location.pathname || '').indexOf('directory') !== -1) cat = 'directory';
+          send({ type: 'outbound', path: window.location.pathname || '/', dest_host: dh, category: cat, utm_source: attr.utm_source || '', utm_medium: attr.utm_medium || '', utm_campaign: attr.utm_campaign || '' });
+        } catch(err) {}
+      });
+    } catch(e) {}
+  })();
+  </script>
+</body>
+</html>
