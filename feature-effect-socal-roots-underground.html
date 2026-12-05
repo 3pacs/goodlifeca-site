@@ -1236,5 +1236,82 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     });
   })();
   </script>
+  <script>
+  (function() {
+    try {
+      var host = window.location.hostname || '';
+      if (host === 'localhost' || host === '127.0.0.1') return;
+      if (window.localStorage && localStorage.getItem("gl_analytics_ignore") === '1') return;
+      var params = new URLSearchParams(window.location.search || '');
+      var attr = {};
+      try { attr = JSON.parse(sessionStorage.getItem('gl_attr') || '{}') || {}; } catch(e) { attr = {}; }
+      ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k) {
+        var v = (params.get(k) || '').trim();
+        if (v) attr[k] = v.slice(0, 60);
+      });
+      if (!attr.referrer_host && document.referrer) {
+        try {
+          var rh = new URL(document.referrer).hostname.toLowerCase();
+          if (rh && rh !== host.toLowerCase()) attr.referrer_host = rh.slice(0, 80);
+        } catch(e) {}
+      }
+      try { sessionStorage.setItem('gl_attr', JSON.stringify(attr)); } catch(e) {}
+
+      var suffix = [];
+      if (attr.utm_source) suffix.push('src=' + attr.utm_source);
+      if (attr.utm_medium) suffix.push('med=' + attr.utm_medium);
+      if (attr.utm_campaign) suffix.push('cmp=' + attr.utm_campaign);
+      if (suffix.length) {
+        document.querySelectorAll('.gl-subscribe-form').forEach(function(f) {
+          var base = f.getAttribute('data-source') || 'site';
+          if (base.indexOf('|') === -1) f.setAttribute('data-source', base + '|' + suffix.join('&'));
+        });
+      }
+
+      var ep = "https://api.goodlifeca.com/api/v1/metrics/event";
+      function send(ev) {
+        if (ep && navigator.sendBeacon) {
+          try {
+            navigator.sendBeacon(ep, new Blob([JSON.stringify(ev)], { type: 'application/json' }));
+          } catch(e) {}
+        }
+        if (window.goatcounter && typeof window.goatcounter.count === 'function' && ev.type !== 'pageview') {
+          try { window.goatcounter.count({ path: ev.type + '/' + (ev.category || 'outbound') + '/' + (ev.dest_host || ''), event: true }); } catch(e) {}
+        }
+      }
+
+      send({
+        type: 'pageview',
+        path: window.location.pathname || '/',
+        utm_source: attr.utm_source || '',
+        utm_medium: attr.utm_medium || '',
+        utm_campaign: attr.utm_campaign || '',
+        referrer_host: attr.referrer_host || ''
+      });
+
+      document.addEventListener('click', function(e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        if (a.classList.contains('story-download') || a.hasAttribute('download')) {
+          send({ type: 'story_download', path: window.location.pathname || '/', dest_host: host, category: 'story_download', utm_source: attr.utm_source || '', utm_medium: attr.utm_medium || '', utm_campaign: attr.utm_campaign || '' });
+          return;
+        }
+        if (!/^https?:\/\//i.test(href)) return;
+        try {
+          var u = new URL(href);
+          if (u.hostname.toLowerCase() === host.toLowerCase()) return;
+          var dh = u.hostname.toLowerCase();
+          var cat = 'outbound';
+          if (/spotify|youtube|youtu\.be|bandcamp|apple\.com|soundcloud/i.test(dh)) cat = 'listen';
+          else if (/instagram|facebook|tiktok|x\.com|twitter/i.test(dh)) cat = 'social';
+          else if (/ticket|dice\.fm|eventbrite|axs\.com|seetickets|tixr|wayfarer|observatory|bellyup|holdingcompany|musicbox/i.test(dh)) cat = 'tickets';
+          else if ((window.location.pathname || '').indexOf('directory') !== -1) cat = 'directory';
+          send({ type: 'outbound', path: window.location.pathname || '/', dest_host: dh, category: cat, utm_source: attr.utm_source || '', utm_medium: attr.utm_medium || '', utm_campaign: attr.utm_campaign || '' });
+        } catch(err) {}
+      });
+    } catch(e) {}
+  })();
+  </script>
 </body>
 </html>
