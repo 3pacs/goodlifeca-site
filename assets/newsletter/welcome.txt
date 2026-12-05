@@ -4,7 +4,7 @@ WELCOME · LONG BEACH TO SAN DIEGO
 ================================================================
 
 GOOD RECORDS. SMALL ROOMS. EVERY THURSDAY.
-Read on the web: https://goodlifeca.com/newsletter.html
+Newsletter: https://goodlifeca.com/newsletter.html
 
 Welcome in. You're officially on the Good Life CA Weekly Dispatch.
 
@@ -30,12 +30,9 @@ whatever brought you here. Real humans read every reply, and it
 helps us cover the rooms you actually care about.
 Reply directly to: hello@goodlifeca.com
 
-================================================================
-SUPPORTED BY: 17th Street Recording Studio (Costa Mesa, CA)
-Editorial coverage is independent and always free. 17th Street supports the desk.
-https://www.17thstreetrecordingstudio.com/?utm_source=goodlifeca&utm_medium=newsletter
-
 ----------------------------------------------------------------
 Good Life CA · Costa Mesa, CA · Independent SoCal Music & Coastal Culture
 Web: https://goodlifeca.com | IG: @thegoodlifepub | Submit a show/record: https://goodlifeca.com/submit.html
 Unsubscribe: {{unsubscribe_url}}
+
+Email choices: {{preferences_url}}

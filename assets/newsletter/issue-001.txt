@@ -93,14 +93,9 @@ Hit reply directly to this email. We read every note, and the best
 tips end up in next Thursday's radar.
 Reply directly to: hello@goodlifeca.com
 
-================================================================
-SUPPORTED BY: 17th Street Recording Studio (Costa Mesa, CA)
-Editorial coverage is independent and always free. 17th Street supports the desk.
-https://www.17thstreetrecordingstudio.com/?utm_source=goodlifeca&utm_medium=newsletter
-
 ----------------------------------------------------------------
 Good Life CA · Costa Mesa, CA · Independent SoCal Music & Coastal Culture
 Web: https://goodlifeca.com | IG: @thegoodlifepub | Submit a show/record: https://goodlifeca.com/submit.html
-Unsubscribe: https://goodlifeca.com/newsletter.html
+Unsubscribe: {{unsubscribe_url}}
 
-Email choices: https://goodlifeca.com/newsletter.html
+Email choices: {{preferences_url}}
