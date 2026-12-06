@@ -100,6 +100,7 @@ header.masthead {
   height: 54px;
   width: auto;
 }
+.mobile-menu, .mobile-primary { display: none; }
 nav.top-nav {
   display: flex;
   flex-wrap: wrap;
@@ -132,7 +133,7 @@ nav.top-nav a.nav-cta:hover {
   border-color: var(--ink);
 }
 
-main { padding: 30px 0 60px; }
+main.wrap { padding-top: 30px; padding-bottom: 60px; }
 
 .kicker {
   font-family: var(--mono);
@@ -1036,9 +1037,56 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .archive-shelf { grid-template-columns: 1fr; }
 }
 @media (max-width: 580px) {
-  .grid { grid-template-columns: 1fr; }
-  article.post { padding: 24px 20px; }
-  .hero { padding: 24px 20px; }
+  .wrap { padding-inline: 16px; }
+  .dateline-bar { padding: 7px 0; font-size: .62rem; letter-spacing: .05em; }
+  .dateline-inner { display: block; }
+  .dateline-inner span:first-child { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dateline-inner span:last-child { display: none; }
+  header.masthead { padding: 12px 0 0; border-bottom-width: 2px; }
+  .masthead-top { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; position: relative; }
+  .brand img { height: 52px; max-width: 100%; object-fit: contain; }
+  nav.top-nav { display: none; }
+  .mobile-menu { display: block; }
+  .mobile-menu summary { display: flex; align-items: center; justify-content: center; min-height: 44px; min-width: 64px; list-style: none; cursor: pointer; font: 700 .75rem var(--mono); border: 1px solid var(--rule); }
+  .mobile-menu summary::-webkit-details-marker { display: none; }
+  .mobile-menu[open] summary { background: var(--ink); color: var(--paper); }
+  .mobile-menu nav { position: absolute; top: 50px; right: 0; z-index: 30; width: min(320px, calc(100vw - 32px)); padding: 8px; background: var(--paper); border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--accent); }
+  .mobile-menu nav a { display: flex; align-items: center; min-height: 44px; padding: 8px 12px; color: var(--ink); font-size: .94rem; }
+  .mobile-primary { display: flex; grid-column: 1 / -1; align-items: center; justify-content: space-between; gap: 8px; }
+  .mobile-primary a { display: flex; align-items: center; justify-content: center; min-height: 44px; color: var(--ink); font: 700 .7rem var(--mono); letter-spacing: .02em; text-transform: uppercase; }
+  .mobile-primary a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+  main.wrap { padding-top: 20px; padding-bottom: 40px; }
+  .hero { padding: 22px 20px; margin-bottom: 24px; box-shadow: 4px 4px 0 var(--accent); }
+  .hero-inner { gap: 0; }
+  .hero .kicker { font-size: .62rem; letter-spacing: .08em; }
+  .hero h1 { font-size: clamp(1.85rem, 8.4vw, 2.35rem); line-height: 1.08; letter-spacing: -.025em; text-transform: none; margin: 10px 0 12px; }
+  .hero p { font-size: 1rem; line-height: 1.5; margin-bottom: 18px; }
+  .hero-actions { gap: 12px; font-size: .68rem; }
+  .btn-zine { min-height: 44px; display: inline-flex; align-items: center; padding: 9px 12px; font-size: .69rem; }
+  .filter-bar { flex-wrap: nowrap; overflow-x: auto; gap: 8px; padding: 0 0 12px; margin-bottom: 0; border-bottom: 0; scrollbar-width: none; }
+  .filter-bar::-webkit-scrollbar { display: none; }
+  .filter-pill { flex: 0 0 auto; min-height: 44px; white-space: nowrap; font-size: .68rem; letter-spacing: .02em; padding: 8px 12px; }
+  .grid { grid-template-columns: 1fr; gap: 0; border-top: 2px solid var(--ink); }
+  .card { padding: 20px 0; border: 0; border-bottom: 1px solid var(--rule); background: transparent; }
+  .card:hover { transform: none; box-shadow: none; }
+  .card-kicker { font-size: .61rem; letter-spacing: .06em; line-height: 1.4; }
+  .card h2 { font-size: 1.4rem; line-height: 1.15; text-transform: none; letter-spacing: -.02em; margin: 7px 0 8px; }
+  .card p { font-size: .93rem; line-height: 1.5; margin-bottom: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  .card-foot { border: 0; padding: 0; font-size: .66rem; }
+  article.post { padding: 22px 18px; box-shadow: 3px 3px 0 var(--ink); }
+  article.post h1 { font-size: clamp(1.8rem, 7.8vw, 2.2rem); line-height: 1.1; text-transform: none; letter-spacing: -.02em; }
+  article.post h2 { font-size: 1.4rem; line-height: 1.15; }
+  article.post .meta { overflow-wrap: anywhere; }
+  .dispatch-box, .article-dispatch, .callout, .prompt-card { padding: 22px 18px; }
+  .dispatch-box h2, .article-dispatch h2, .footer-dispatch h2 { font-size: 1.5rem; line-height: 1.12; text-transform: none; }
+  .dispatch-box { margin-top: 28px; box-shadow: 4px 4px 0 var(--accent); }
+  .dispatch-form input, form.intake input, form.intake select, form.intake textarea { font-size: 16px; min-width: 0; }
+  .dispatch-form button, form.intake button { min-height: 44px; }
+  .footer-dispatch { padding: 28px 0; }
+  .footer-dispatch-inner { gap: 18px; }
+  .footer-inner { gap: 20px; }
+  .footer-mark { align-items: flex-start; }
+  .footer-mark img { width: 36px; height: 36px; }
   .ticket-stub { grid-template-columns: 1fr; }
   .ticket-left { border-right: 0; border-bottom: 2px dashed #ff8c42; align-items: flex-start; text-align: left; }
   .nl-pane { padding: 20px 16px; }
@@ -1064,11 +1112,30 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .shop-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; margin:32px 0; }
 .shop-card { border:2px solid #0d0d0d; padding:20px; min-width:0; }
 .shop-card img { display:block; width:100%; aspect-ratio:1; object-fit:contain; }
+.shop-card h2 { font-family:var(--display); font-size:1.5rem; line-height:1.15; margin:16px 0 8px; }
+.shop-price { font-weight:800; font-size:1rem; }
 .shop-details { margin:32px 0; max-width:760px; }
 .shop-details summary { cursor:pointer; padding:16px 0; font-weight:700; }
 .shop-details details { border-bottom:1px solid #aaa; }
 .shop-grid p, .shop-details p { font-size:1rem; }
 @media(max-width:700px) { .shop-hero, .shop-grid { grid-template-columns:1fr; } .shop-hero { padding:28px 0; gap:20px; } .shop-mark { min-height:180px; padding:24px; } }
+@media(max-width:580px) {
+  .shop-hero { padding: 4px 0 24px; gap: 0; }
+  .shop-hero h1 { font-size: 2.5rem; line-height: 1.04; letter-spacing: -.03em; margin: 10px 0 12px; }
+  .shop-hero p { font-size: .94rem; margin: 0 0 12px; }
+  .shop-mark { display: none; }
+  .shop-button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 10px 14px; font-size: .8rem; margin: 4px 0; }
+  .shop-grid { gap: 14px; margin: 24px 0; }
+  .shop-card { display: grid; grid-template-columns: 110px minmax(0,1fr); align-items: start; column-gap: 14px; row-gap: 6px; padding: 16px 14px; background: var(--paper); }
+  .shop-card img { grid-column: 1; grid-row: 1 / span 4; height: 180px; aspect-ratio: auto; }
+  .shop-card h2 { grid-column: 2; font-size: 1.25rem; line-height: 1.15; margin: 0; }
+  .shop-card p { grid-column: 2; font-size: .86rem; line-height: 1.45; margin: 0; }
+  .shop-card .shop-price { grid-column: 2; font-size: .94rem; }
+  .shop-card .shop-button { grid-column: 2; width: 100%; margin: 2px 0 0; font-size: .72rem; padding-inline: 8px; }
+  .shop-details { margin: 24px 0; }
+  .shop-details summary { font-size: .94rem; min-height: 44px; }
+}
+@media(max-width:360px) { .shop-card { grid-template-columns: 90px minmax(0,1fr); column-gap: 12px; padding: 14px 12px; } }
 </style>
 </head>
 <body>
@@ -1086,17 +1153,22 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
         <div class="brand-lockup">
           <a class="brand" href="index.html"><img src="assets/brand/good-life-boxed-ca.png" alt="GOOD LIFE CA" /></a>
         </div>
-        <nav class="top-nav">
-          <a href="index.html">Dispatches</a>
-          <a href="shows.html">Shows</a>
-          <a href="newsletter.html">Newsletter</a>
-          <a href="directory.html">Directory</a>
-          <a href="shop.html">Shop</a>
-          <a href="about.html">About</a>
-          <a href="https://www.instagram.com/thegoodlifepub/" target="_blank" rel="noopener">IG</a>
-          <a href="feed.xml">RSS</a>
-          <a class="nav-cta" href="submit.html">Submit / Tip</a>
+        <nav class="top-nav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Dispatches</a>
+<a href="shows.html">Shows</a>
+<a href="newsletter.html">Newsletter</a>
+<a href="directory.html">Directory</a>
+<a href="shop.html">Shop</a>
+<a href="about.html">About</a>
+<a href="https://www.instagram.com/thegoodlifepub/" target="_blank" rel="noopener">Instagram</a>
+<a href="feed.xml">RSS</a>
+<a href="submit.html" class="nav-cta">Submit / Tip</a>
         </nav>
+        <details class="mobile-menu">
+          <summary>Menu</summary>
+          <nav aria-label="More navigation"><a href="directory.html">Directory</a><a href="about.html">About</a><a href="https://www.instagram.com/thegoodlifepub/" target="_blank" rel="noopener">Instagram</a><a href="feed.xml">RSS</a><a href="submit.html" class="nav-cta">Submit / Tip</a></nav>
+        </details>
+        <nav class="mobile-primary" aria-label="Main navigation"><a href="index.html" aria-current="page">Dispatches</a><a href="shows.html">Shows</a><a href="shop.html">Shop</a><a href="newsletter.html">Newsletter</a></nav>
       </div>
     </div>
   </header>
@@ -1106,8 +1178,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <div class="hero-inner">
             <div>
               <div class="kicker">LEAD DISPATCH · The Builders</div>
-              <h1><a href="santa-ana-artist-grants-dec-2026.html">Santa Ana Arts Grants: Mandatory Dec 7 or 8 Briefing for Up to $10K</a></h1>
-              <p>Santa Ana&#x27;s Investing in the Artist round offers up to $10,000 for individual artists and $20,000 for eligible arts organizations. Music projects qualify, but you have to hit the Dec 7 or 8 briefing.</p>
+              <h1><a href="santa-ana-artist-grants-dec-2026.html">Up to $10K for local artists</a></h1>
+              <p>Santa Ana is funding public art and music projects. Briefing Dec 7 or 8; applications close Dec 21.</p>
               <div class="hero-actions">
                 <a class="btn-zine" href="santa-ana-artist-grants-dec-2026.html">Read Dispatch →</a>
                 <span>2026-12-05</span>
@@ -1117,11 +1189,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             <img class="hero-stamp" src="assets/brand/skunk-gl-square.png" alt="GL Monogram" />
           </div>
         </section>
-        <div class="filter-bar"><button class="filter-pill active" data-col="ALL">All Dispatches</button><button class="filter-pill" data-col="5 Shows Worth Leaving the House For">5 Shows Worth Leaving the House For</button><button class="filter-pill" data-col="The Builders">The Builders</button><button class="filter-pill" data-col="Fresh Off the Coast">Fresh Off the Coast</button><button class="filter-pill" data-col="Lineage &amp; Liner Notes">Lineage &amp; Liner Notes</button><button class="filter-pill" data-col="The Crate">The Crate</button><button class="filter-pill" data-col="The Room Check">The Room Check</button></div><section class="grid">
+        <div class="filter-bar"><button class="filter-pill active" aria-pressed="true" data-col="ALL">Latest</button><button class="filter-pill" aria-pressed="false" data-col="5 Shows Worth Leaving the House For">Shows</button><button class="filter-pill" aria-pressed="false" data-col="The Builders">Builders</button><button class="filter-pill" aria-pressed="false" data-col="Fresh Off the Coast">New music</button><button class="filter-pill" aria-pressed="false" data-col="Lineage &amp; Liner Notes">Lineage</button><button class="filter-pill" aria-pressed="false" data-col="The Crate">The Crate</button><button class="filter-pill" aria-pressed="false" data-col="The Room Check">Rooms</button></div><section class="grid">
             <div class="card" data-col="5 Shows Worth Leaving the House For">
               <div>
                 <div class="card-kicker">5 Shows Worth Leaving the House For</div>
-                <h2><a href="tomorrows-bad-seeds-tower-74-costa-mesa-dec-5.html">Saturday in Costa Mesa: CaliReggae Minifest at Tiki Bar</a></h2>
+                <h2><a href="tomorrows-bad-seeds-tower-74-costa-mesa-dec-5.html">CaliReggae Minifest hits Costa Mesa</a></h2>
                 <p>Tomorrows Bad Seeds, Brewfish and The Resinators are on Saturday&#x27;s CaliReggae Minifest bill. The Resinators confirmed Tiki Bar and an 8:40 p.m. set.</p>
               </div>
               <div class="card-foot">
@@ -1132,7 +1204,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             <div class="card" data-col="The Builders">
               <div>
                 <div class="card-kicker">The Builders</div>
-                <h2><a href="wed-the-builders-costa-mesa-ecosystem.html">The Builders: The Indie Labels, Board Shapers &amp; Illustrators Holding Up the Coast</a></h2>
+                <h2><a href="wed-the-builders-costa-mesa-ecosystem.html">The builders behind the bands</a></h2>
                 <p>Bands get the marquee, but a scene only survives because of the companies behind the curtain—from Costa Mesa surfboard shapers to indie labels and album illustrators.</p>
               </div>
               <div class="card-foot">
@@ -1143,7 +1215,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             <div class="card" data-col="Fresh Off the Coast">
               <div>
                 <div class="card-kicker">Fresh Off the Coast</div>
-                <h2><a href="underground-rotation-rumble-king-the-tones-cope.html">Underground Rotation: Rumble King, The Tones &amp; Mr. Hvndsome feat. Cope</a></h2>
+                <h2><a href="underground-rotation-rumble-king-the-tones-cope.html">Three cuts from the underground</a></h2>
                 <p>Three gritty, zero-hype releases from the edges of the SoCal blues-rock, roots, and hip-hop-reggae underground worth queuing up tonight.</p>
               </div>
               <div class="card-foot">
@@ -1154,7 +1226,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             <div class="card" data-col="5 Shows Worth Leaving the House For">
               <div>
                 <div class="card-kicker">5 Shows Worth Leaving the House For</div>
-                <h2><a href="thu-5-shows-socal-december.html">5 SoCal Shows Worth Leaving the House For (December Into Early &#x27;27)</a></h2>
+                <h2><a href="thu-5-shows-socal-december.html">Five shows worth getting out for</a></h2>
                 <p>Long Beach Dub Allstars hit OB and Redondo Beach back-to-back next week, plus four early-2027 OC and San Diego rooms worth locking in now.</p>
               </div>
               <div class="card-foot">
@@ -1165,7 +1237,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             <div class="card" data-col="Lineage &amp; Liner Notes">
               <div>
                 <div class="card-kicker">Lineage &amp; Liner Notes</div>
-                <h2><a href="ten-years-of-iration-double-up.html">Ten Years of Iration&#x27;s &#x27;Double Up&#x27;: Why Stripping Back the Wall of Sound Aged Best</a></h2>
+                <h2><a href="ten-years-of-iration-double-up.html">Iration&#x27;s Double Up, ten years on</a></h2>
                 <p>A decade after Iration released &#x27;Double Up&#x27; on December 2, 2016, the acoustic reimagining still holds up as a blueprint for California reggae songwriting.</p>
               </div>
               <div class="card-foot">
@@ -1176,7 +1248,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             <div class="card" data-col="The Crate">
               <div>
                 <div class="card-kicker">The Crate</div>
-                <h2><a href="sat-the-crate-oc-lb-dub-dna.html">The Crate: Why the 90s Long Beach &amp; OC Punk-Dub Crossroads Still Runs This Scene</a></h2>
+                <h2><a href="sat-the-crate-oc-lb-dub-dna.html">Before Cali reggae had a name</a></h2>
                 <p>Before &#x27;Cali reggae&#x27; had a playlist name, it was just punk kids in Long Beach and Costa Mesa trading Scientist dub LPs and 4-track cassettes.</p>
               </div>
               <div class="card-foot">
@@ -1187,7 +1259,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             <div class="card" data-col="The Crate">
               <div>
                 <div class="card-kicker">The Crate</div>
-                <h2><a href="san-clemente-surf-to-stage-wheeland-brothers.html">San Clemente&#x27;s Surf-to-Stage Pipeline: Wheeland Brothers &amp; Coastal Songwriting</a></h2>
+                <h2><a href="san-clemente-surf-to-stage-wheeland-brothers.html">Wheeland Brothers: from surf to stage</a></h2>
                 <p>From Trestles dawn patrol to acoustic surf-reggae hooks—why San Clemente keeps turning out songs that sound like salt water and afternoon wind.</p>
               </div>
               <div class="card-foot">
@@ -1198,7 +1270,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             <div class="card" data-col="Fresh Off the Coast">
               <div>
                 <div class="card-kicker">Fresh Off the Coast</div>
-                <h2><a href="fri-fresh-off-the-coast.html">Fresh Off the Coast: Arise Roots, Vibestrong, John Landry &amp; Mix Mob</a></h2>
+                <h2><a href="fri-fresh-off-the-coast.html">Four coastal cuts for your rotation</a></h2>
                 <p>Four coastal cuts in heavy rotation this week—from roots-lover&#x27;s rock harmonies to late-night dub grooves, with direct links to listen.</p>
               </div>
               <div class="card-foot">
@@ -1209,7 +1281,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             <div class="card" data-col="The Builders">
               <div>
                 <div class="card-kicker">The Builders</div>
-                <h2><a href="westside-costa-mesa-music-surf-workshop.html">Westside Costa Mesa: How One Industrial Corridor Became OC&#x27;s Music &amp; Surf Workshop</a></h2>
+                <h2><a href="westside-costa-mesa-music-surf-workshop.html">Costa Mesa&#x27;s creative backstreets</a></h2>
                 <p>Tucked between surfboard shaping bays, taco spots, and small live rooms, Westside Costa Mesa is still where Orange County&#x27;s real creative work gets built.</p>
               </div>
               <div class="card-foot">
@@ -1220,7 +1292,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             <div class="card" data-col="The Room Check">
               <div>
                 <div class="card-kicker">The Room Check</div>
-                <h2><a href="mon-room-check-socal-small-rooms.html">The Room Check: Why Small Coastal Rooms Beat Festival Lawns Every Time</a></h2>
+                <h2><a href="mon-room-check-socal-small-rooms.html">Small rooms beat festival lawns</a></h2>
                 <p>From The Wayfarer and The Harp in Costa Mesa to Ocean Beach&#x27;s Holding Company and Solana Beach&#x27;s Belly Up—why the 250-cap room is still where the scene actually happens.</p>
               </div>
               <div class="card-foot">
@@ -1231,7 +1303,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             <div class="card" data-col="Lineage &amp; Liner Notes">
               <div>
                 <div class="card-kicker">Lineage &amp; Liner Notes</div>
-                <h2><a href="feature-effect-socal-roots-underground.html">The Feature Effect: How Collaborators Connect the Modern SoCal Roots Underground</a></h2>
+                <h2><a href="feature-effect-socal-roots-underground.html">SoCal reggae runs on collaboration</a></h2>
                 <p>In Southern California reggae and roots, the real story isn&#x27;t solo stardom—it&#x27;s the web of vocal features and session players jumping between records.</p>
               </div>
               <div class="card-foot">
@@ -1241,7 +1313,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
             </div></section>
         <section class="dispatch-box" id="dispatch-signup">
           <div class="kicker" style="color:#ff8c42;">WEEKLY EMAIL · THURSDAYS · ZERO SPAM</div>
-          <h2>Get the Thursday Show Radar &amp; Coastal Cuts</h2>
+          <h2>The good stuff, weekly.</h2>
           <p>One email a week: the SoCal shows worth leaving the house for, plus the best new coastal records. <a href="newsletter.html" style="color:#ff8c42;text-decoration:underline;">Preview Issue #01 first →</a></p>
 
       <form class="dispatch-form gl-subscribe-form" data-source="homepage" data-surface="dark" style="flex-wrap:wrap" novalidate>
@@ -1262,8 +1334,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           const pills = document.querySelectorAll('.filter-pill');
           const cards = document.querySelectorAll('.card');
           pills.forEach(btn => btn.addEventListener('click', () => {
-            pills.forEach(b => b.classList.remove('active'));
+            pills.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
             btn.classList.add('active');
+            btn.setAttribute('aria-pressed', 'true');
             const target = btn.getAttribute('data-col');
             cards.forEach(c => {
               c.style.display = (target === 'ALL' || c.getAttribute('data-col') === target) ? '' : 'none';

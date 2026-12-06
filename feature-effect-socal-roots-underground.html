@@ -5,22 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="referrer" content="no-referrer" />
 
-  <title>The Feature Effect: How Collaborators Connect the Modern SoCal Roots Underground · GOOD LIFE CA</title>
+  <title>SoCal reggae runs on collaboration · GOOD LIFE CA</title>
   <meta name="description" content="In Southern California reggae and roots, the real story isn&#x27;t solo stardom—it&#x27;s the web of vocal features and session players jumping between records." />
   <link rel="canonical" href="https://goodlifeca.com/feature-effect-socal-roots-underground.html" />
   <meta property="og:site_name" content="GOOD LIFE CA" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="The Feature Effect: How Collaborators Connect the Modern SoCal Roots Underground · GOOD LIFE CA" />
+  <meta property="og:title" content="SoCal reggae runs on collaboration · GOOD LIFE CA" />
   <meta property="og:description" content="In Southern California reggae and roots, the real story isn&#x27;t solo stardom—it&#x27;s the web of vocal features and session players jumping between records." />
   <meta property="og:url" content="https://goodlifeca.com/feature-effect-socal-roots-underground.html" />
   <meta property="og:image" content="https://goodlifeca.com/assets/og/feature-effect-socal-roots-underground.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="The Feature Effect: How Collaborators Connect the Modern SoCal Roots Underground · GOOD LIFE CA" />
+  <meta name="twitter:title" content="SoCal reggae runs on collaboration · GOOD LIFE CA" />
   <meta name="twitter:description" content="In Southern California reggae and roots, the real story isn&#x27;t solo stardom—it&#x27;s the web of vocal features and session players jumping between records." />
   <meta name="twitter:image" content="https://goodlifeca.com/assets/og/feature-effect-socal-roots-underground.png" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The Feature Effect: How Collaborators Connect the Modern SoCal Roots Underground", "description": "In Southern California reggae and roots, the real story isn't solo stardom—it's the web of vocal features and session players jumping between records.", "datePublished": "2026-12-01", "author": {"@type": "Person", "name": "Goldy"}, "publisher": {"@type": "Organization", "name": "GOOD LIFE CA", "url": "https://goodlifeca.com/"}, "image": "https://goodlifeca.com/assets/og/feature-effect-socal-roots-underground.png", "mainEntityOfPage": "https://goodlifeca.com/feature-effect-socal-roots-underground.html"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SoCal reggae runs on collaboration", "description": "In Southern California reggae and roots, the real story isn't solo stardom—it's the web of vocal features and session players jumping between records.", "datePublished": "2026-12-01", "author": {"@type": "Person", "name": "Goldy"}, "publisher": {"@type": "Organization", "name": "GOOD LIFE CA", "url": "https://goodlifeca.com/"}, "image": "https://goodlifeca.com/assets/og/feature-effect-socal-roots-underground.png", "mainEntityOfPage": "https://goodlifeca.com/feature-effect-socal-roots-underground.html"}</script>
   <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon.png" />
   <link rel="alternate" type="application/rss+xml" title="GOOD LIFE CA" href="feed.xml" />
   <style>
@@ -100,6 +100,7 @@ header.masthead {
   height: 54px;
   width: auto;
 }
+.mobile-menu, .mobile-primary { display: none; }
 nav.top-nav {
   display: flex;
   flex-wrap: wrap;
@@ -132,7 +133,7 @@ nav.top-nav a.nav-cta:hover {
   border-color: var(--ink);
 }
 
-main { padding: 30px 0 60px; }
+main.wrap { padding-top: 30px; padding-bottom: 60px; }
 
 .kicker {
   font-family: var(--mono);
@@ -1036,9 +1037,56 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .archive-shelf { grid-template-columns: 1fr; }
 }
 @media (max-width: 580px) {
-  .grid { grid-template-columns: 1fr; }
-  article.post { padding: 24px 20px; }
-  .hero { padding: 24px 20px; }
+  .wrap { padding-inline: 16px; }
+  .dateline-bar { padding: 7px 0; font-size: .62rem; letter-spacing: .05em; }
+  .dateline-inner { display: block; }
+  .dateline-inner span:first-child { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dateline-inner span:last-child { display: none; }
+  header.masthead { padding: 12px 0 0; border-bottom-width: 2px; }
+  .masthead-top { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; position: relative; }
+  .brand img { height: 52px; max-width: 100%; object-fit: contain; }
+  nav.top-nav { display: none; }
+  .mobile-menu { display: block; }
+  .mobile-menu summary { display: flex; align-items: center; justify-content: center; min-height: 44px; min-width: 64px; list-style: none; cursor: pointer; font: 700 .75rem var(--mono); border: 1px solid var(--rule); }
+  .mobile-menu summary::-webkit-details-marker { display: none; }
+  .mobile-menu[open] summary { background: var(--ink); color: var(--paper); }
+  .mobile-menu nav { position: absolute; top: 50px; right: 0; z-index: 30; width: min(320px, calc(100vw - 32px)); padding: 8px; background: var(--paper); border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--accent); }
+  .mobile-menu nav a { display: flex; align-items: center; min-height: 44px; padding: 8px 12px; color: var(--ink); font-size: .94rem; }
+  .mobile-primary { display: flex; grid-column: 1 / -1; align-items: center; justify-content: space-between; gap: 8px; }
+  .mobile-primary a { display: flex; align-items: center; justify-content: center; min-height: 44px; color: var(--ink); font: 700 .7rem var(--mono); letter-spacing: .02em; text-transform: uppercase; }
+  .mobile-primary a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+  main.wrap { padding-top: 20px; padding-bottom: 40px; }
+  .hero { padding: 22px 20px; margin-bottom: 24px; box-shadow: 4px 4px 0 var(--accent); }
+  .hero-inner { gap: 0; }
+  .hero .kicker { font-size: .62rem; letter-spacing: .08em; }
+  .hero h1 { font-size: clamp(1.85rem, 8.4vw, 2.35rem); line-height: 1.08; letter-spacing: -.025em; text-transform: none; margin: 10px 0 12px; }
+  .hero p { font-size: 1rem; line-height: 1.5; margin-bottom: 18px; }
+  .hero-actions { gap: 12px; font-size: .68rem; }
+  .btn-zine { min-height: 44px; display: inline-flex; align-items: center; padding: 9px 12px; font-size: .69rem; }
+  .filter-bar { flex-wrap: nowrap; overflow-x: auto; gap: 8px; padding: 0 0 12px; margin-bottom: 0; border-bottom: 0; scrollbar-width: none; }
+  .filter-bar::-webkit-scrollbar { display: none; }
+  .filter-pill { flex: 0 0 auto; min-height: 44px; white-space: nowrap; font-size: .68rem; letter-spacing: .02em; padding: 8px 12px; }
+  .grid { grid-template-columns: 1fr; gap: 0; border-top: 2px solid var(--ink); }
+  .card { padding: 20px 0; border: 0; border-bottom: 1px solid var(--rule); background: transparent; }
+  .card:hover { transform: none; box-shadow: none; }
+  .card-kicker { font-size: .61rem; letter-spacing: .06em; line-height: 1.4; }
+  .card h2 { font-size: 1.4rem; line-height: 1.15; text-transform: none; letter-spacing: -.02em; margin: 7px 0 8px; }
+  .card p { font-size: .93rem; line-height: 1.5; margin-bottom: 10px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  .card-foot { border: 0; padding: 0; font-size: .66rem; }
+  article.post { padding: 22px 18px; box-shadow: 3px 3px 0 var(--ink); }
+  article.post h1 { font-size: clamp(1.8rem, 7.8vw, 2.2rem); line-height: 1.1; text-transform: none; letter-spacing: -.02em; }
+  article.post h2 { font-size: 1.4rem; line-height: 1.15; }
+  article.post .meta { overflow-wrap: anywhere; }
+  .dispatch-box, .article-dispatch, .callout, .prompt-card { padding: 22px 18px; }
+  .dispatch-box h2, .article-dispatch h2, .footer-dispatch h2 { font-size: 1.5rem; line-height: 1.12; text-transform: none; }
+  .dispatch-box { margin-top: 28px; box-shadow: 4px 4px 0 var(--accent); }
+  .dispatch-form input, form.intake input, form.intake select, form.intake textarea { font-size: 16px; min-width: 0; }
+  .dispatch-form button, form.intake button { min-height: 44px; }
+  .footer-dispatch { padding: 28px 0; }
+  .footer-dispatch-inner { gap: 18px; }
+  .footer-inner { gap: 20px; }
+  .footer-mark { align-items: flex-start; }
+  .footer-mark img { width: 36px; height: 36px; }
   .ticket-stub { grid-template-columns: 1fr; }
   .ticket-left { border-right: 0; border-bottom: 2px dashed #ff8c42; align-items: flex-start; text-align: left; }
   .nl-pane { padding: 20px 16px; }
@@ -1064,11 +1112,30 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .shop-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; margin:32px 0; }
 .shop-card { border:2px solid #0d0d0d; padding:20px; min-width:0; }
 .shop-card img { display:block; width:100%; aspect-ratio:1; object-fit:contain; }
+.shop-card h2 { font-family:var(--display); font-size:1.5rem; line-height:1.15; margin:16px 0 8px; }
+.shop-price { font-weight:800; font-size:1rem; }
 .shop-details { margin:32px 0; max-width:760px; }
 .shop-details summary { cursor:pointer; padding:16px 0; font-weight:700; }
 .shop-details details { border-bottom:1px solid #aaa; }
 .shop-grid p, .shop-details p { font-size:1rem; }
 @media(max-width:700px) { .shop-hero, .shop-grid { grid-template-columns:1fr; } .shop-hero { padding:28px 0; gap:20px; } .shop-mark { min-height:180px; padding:24px; } }
+@media(max-width:580px) {
+  .shop-hero { padding: 4px 0 24px; gap: 0; }
+  .shop-hero h1 { font-size: 2.5rem; line-height: 1.04; letter-spacing: -.03em; margin: 10px 0 12px; }
+  .shop-hero p { font-size: .94rem; margin: 0 0 12px; }
+  .shop-mark { display: none; }
+  .shop-button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 10px 14px; font-size: .8rem; margin: 4px 0; }
+  .shop-grid { gap: 14px; margin: 24px 0; }
+  .shop-card { display: grid; grid-template-columns: 110px minmax(0,1fr); align-items: start; column-gap: 14px; row-gap: 6px; padding: 16px 14px; background: var(--paper); }
+  .shop-card img { grid-column: 1; grid-row: 1 / span 4; height: 180px; aspect-ratio: auto; }
+  .shop-card h2 { grid-column: 2; font-size: 1.25rem; line-height: 1.15; margin: 0; }
+  .shop-card p { grid-column: 2; font-size: .86rem; line-height: 1.45; margin: 0; }
+  .shop-card .shop-price { grid-column: 2; font-size: .94rem; }
+  .shop-card .shop-button { grid-column: 2; width: 100%; margin: 2px 0 0; font-size: .72rem; padding-inline: 8px; }
+  .shop-details { margin: 24px 0; }
+  .shop-details summary { font-size: .94rem; min-height: 44px; }
+}
+@media(max-width:360px) { .shop-card { grid-template-columns: 90px minmax(0,1fr); column-gap: 12px; padding: 14px 12px; } }
 </style>
 </head>
 <body>
@@ -1086,17 +1153,22 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
         <div class="brand-lockup">
           <a class="brand" href="index.html"><img src="assets/brand/good-life-boxed-ca.png" alt="GOOD LIFE CA" /></a>
         </div>
-        <nav class="top-nav">
+        <nav class="top-nav" aria-label="Main navigation">
           <a href="index.html">Dispatches</a>
-          <a href="shows.html">Shows</a>
-          <a href="newsletter.html">Newsletter</a>
-          <a href="directory.html">Directory</a>
-          <a href="shop.html">Shop</a>
-          <a href="about.html">About</a>
-          <a href="https://www.instagram.com/thegoodlifepub/" target="_blank" rel="noopener">IG</a>
-          <a href="feed.xml">RSS</a>
-          <a class="nav-cta" href="submit.html">Submit / Tip</a>
+<a href="shows.html">Shows</a>
+<a href="newsletter.html">Newsletter</a>
+<a href="directory.html">Directory</a>
+<a href="shop.html">Shop</a>
+<a href="about.html">About</a>
+<a href="https://www.instagram.com/thegoodlifepub/" target="_blank" rel="noopener">Instagram</a>
+<a href="feed.xml">RSS</a>
+<a href="submit.html" class="nav-cta">Submit / Tip</a>
         </nav>
+        <details class="mobile-menu">
+          <summary>Menu</summary>
+          <nav aria-label="More navigation"><a href="directory.html">Directory</a><a href="about.html">About</a><a href="https://www.instagram.com/thegoodlifepub/" target="_blank" rel="noopener">Instagram</a><a href="feed.xml">RSS</a><a href="submit.html" class="nav-cta">Submit / Tip</a></nav>
+        </details>
+        <nav class="mobile-primary" aria-label="Main navigation"><a href="index.html">Dispatches</a><a href="shows.html">Shows</a><a href="shop.html">Shop</a><a href="newsletter.html">Newsletter</a></nav>
       </div>
     </div>
   </header>
@@ -1104,7 +1176,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
         <article class="post">
           <div class="kicker">Lineage &amp; Liner Notes</div>
-          <h1>The Feature Effect: How Collaborators Connect the Modern SoCal Roots Underground</h1>
+          <h1>SoCal reggae runs on collaboration</h1>
           <div class="meta">2026-12-01 · lineage · dread-kennedy · collaborations · roots · socal </div>
           <hr />
           <p>If you want to map how healthy an underground scene is, don&#x27;t look at festival headliners—look at <strong>who&#x27;s jumping on each other&#x27;s singles</strong>.</p>
