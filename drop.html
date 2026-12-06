@@ -1320,7 +1320,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           <input type="text" id="drop-credit" placeholder="e.g. Quan Dam (@thejakofheartz)" />
 
           <label for="drop-permission">Permission &amp; Usage</label>
-          <select id="drop-permission">
+          <select id="drop-permission" required>
+            <option value="" selected disabled>Choose how we may use this material</option>
             <option value="publish_clips_and_quotes">OK to publish video/audio clips &amp; quotes on goodlifeca.com and @thegoodlifepub</option>
             <option value="quotes_only">Written quotes only (do not publish raw video/audio)</option>
             <option value="off_the_record">Off the record / background only (do not publish)</option>
@@ -1372,7 +1373,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           return;
         }
 
-        fetch(API_BASE + '/api/v1/drop/info?t=' + encodeURIComponent(token))
+        fetch(API_BASE + '/api/v1/drop/info', {{headers: {{'X-Drop-Token': token}}}})
           .then(r => r.json())
           .then(info => {
             if (!info || !info.ok) {
