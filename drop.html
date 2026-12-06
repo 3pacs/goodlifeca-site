@@ -1275,33 +1275,73 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   <main class="wrap" id="main-content" tabindex="-1">
 
     <article class="post" id="gl-drop-app">
-      <div class="kicker">Good Life CA · Direct HQ Drop</div>
-      <h1 id="drop-title">Drop Your Clip or Voice Memo</h1>
-      <p id="drop-sub">Send original, uncompressed phone video (.mov / .mp4) or voice memos (.m4a / .wav) straight to the desk—no social-media compression.</p>
+      <div class="kicker">Good Life CA · Direct HQ Studio Drop</div>
+      <h1 id="drop-title">Drop Full-Res Video or Audio</h1>
+      <p id="drop-sub">Send original, uncompressed phone video (.mov / .mp4), photos, or a voice note straight to the desk. Zero Instagram compression.</p>
 
       <div id="drop-locked" class="callout" style="display:none;">
-        <strong>Invite link required:</strong> This upload room requires a personal Good Life CA drop link. Need a fresh link? Email <a href="mailto:goldy@goodlifeca.com">goldy@goodlifeca.com</a>.
+        <strong>Invite link required:</strong> This drop room uses a personal Good Life CA link. Need a fresh one? Email <a href="mailto:goldy@goodlifeca.com">goldy@goodlifeca.com</a>.
       </div>
 
-      <form class="intake" id="drop-form" style="display:none;">
-        <label for="drop-file">Choose Video or Voice Memo (up to <span id="drop-max-mb">500</span> MB)</label>
-        <input type="file" id="drop-file" accept="video/*,audio/*,image/*,.mov,.mp4,.m4a,.wav,.mp3" required />
-
-        <label for="drop-notes">Quick Note (optional — which question, or anything off the record)</label>
-        <textarea id="drop-notes" rows="3" placeholder="e.g. Answers to Q1-Q3, or feel free to quote everything"></textarea>
-
-        <button type="submit" id="drop-btn">Upload Full-Res File →</button>
-
-        <div id="drop-progress-wrap" style="display:none;margin-top:16px;">
-          <div style="background:#e4dfd3;border:2px solid #0d0d0d;height:18px;width:100%;">
-            <div id="drop-progress-bar" style="background:#c1121f;height:100%;width:0%;transition:width 0.15s;"></div>
-          </div>
-          <p id="drop-status" style="font-family:Menlo,monospace;font-size:13px;margin-top:8px;"></p>
+      <div id="drop-room" style="display:none;">
+        <div id="drop-prompts-box" class="callout" style="display:none;background:#0d0d0d;color:#f6f3eb;border-color:#0d0d0d;">
+          <div class="kicker" style="color:#ff8c42;">YOUR QUESTIONS (ANSWER ANY OR ALL)</div>
+          <ol id="drop-prompts-list" style="margin:10px 0 0 18px;padding:0;line-height:1.55;"></ol>
         </div>
-      </form>
 
-      <div id="drop-done" class="callout" style="display:none;">
-        <strong>Received full-res.</strong> Your file landed cleanly on the Good Life CA desk. Receipt ID: <code id="drop-receipt"></code>. You can drop another clip below or close this tab.
+        <details style="margin:16px 0;padding:12px 14px;border:2px solid #0d0d0d;background:var(--bg);">
+          <summary style="cursor:pointer;font-family:var(--mono);font-size:0.78rem;font-weight:700;text-transform:uppercase;min-height:36px;display:flex;align-items:center;">30-Second Setup for Broadcast-Grade Clips (Tap to Expand)</summary>
+          <ul style="margin:10px 0 4px 18px;font-size:0.94rem;">
+            <li><strong>Video:</strong> Shoot in your normal iPhone/Android Camera app (1080p or 4K), vertical (9:16), prop the phone at eye level, face a window or warm lamp.</li>
+            <li><strong>Audio:</strong> Quiet room or parked car works great. Hold the phone 8-12 inches away and talk normally.</li>
+            <li><strong>No pressure:</strong> One 60-90 second clip or a quick voice note is plenty.</li>
+          </ul>
+        </details>
+
+        <div id="voice-recorder-box" style="margin:18px 0;padding:16px;border:2px solid #0d0d0d;background:var(--paper);">
+          <div class="kicker">OPTION A · RECORD A VOICE NOTE RIGHT HERE</div>
+          <p style="font-size:0.92rem;margin:6px 0 12px;">No file hunting. Tap record, tell the story, preview it, and send full quality.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <button type="button" id="rec-start-btn" style="min-height:44px;padding:10px 16px;background:#c1121f;color:#fff;border:2px solid #0d0d0d;font-family:var(--mono);font-size:0.78rem;font-weight:700;text-transform:uppercase;cursor:pointer;">● Start Voice Note</button>
+            <button type="button" id="rec-stop-btn" style="display:none;min-height:44px;padding:10px 16px;background:#0d0d0d;color:#fff;border:2px solid #0d0d0d;font-family:var(--mono);font-size:0.78rem;font-weight:700;text-transform:uppercase;cursor:pointer;">■ Stop (<span id="rec-timer">0:00</span>)</button>
+          </div>
+          <div id="rec-preview-wrap" style="display:none;margin-top:12px;">
+            <audio id="rec-audio" controls style="width:100%;margin-bottom:10px;"></audio>
+            <button type="button" id="rec-upload-btn" style="min-height:44px;padding:10px 16px;background:#0d0d0d;color:#fff;border:2px solid #0d0d0d;font-family:var(--mono);font-size:0.78rem;font-weight:700;text-transform:uppercase;cursor:pointer;">Send Recorded Voice Note →</button>
+          </div>
+        </div>
+
+        <form class="intake" id="drop-form">
+          <div class="kicker" style="margin-bottom:6px;">OPTION B · DROP FULL-RES VIDEO, AUDIO, OR PHOTOS</div>
+          <label for="drop-file">Choose one or more files from Camera Roll / Files (up to <span id="drop-max-mb">500</span> MB each)</label>
+          <input type="file" id="drop-file" multiple accept="video/*,audio/*,image/*,.mov,.mp4,.m4a,.wav,.mp3,.heic" />
+
+          <label for="drop-credit">How should we credit you? (Name or @handle)</label>
+          <input type="text" id="drop-credit" placeholder="e.g. Quan Dam (@thejakofheartz)" />
+
+          <label for="drop-permission">Permission &amp; Usage</label>
+          <select id="drop-permission">
+            <option value="publish_clips_and_quotes">OK to publish video/audio clips &amp; quotes on goodlifeca.com and @thegoodlifepub</option>
+            <option value="quotes_only">Written quotes only (do not publish raw video/audio)</option>
+            <option value="off_the_record">Off the record / background only (do not publish)</option>
+          </select>
+
+          <label for="drop-notes">Quick Note (optional: which question, or anything to double-check)</label>
+          <textarea id="drop-notes" rows="3" placeholder="e.g. Answers Q1-Q2, spell my bandmate's name as..."></textarea>
+
+          <button type="submit" id="drop-btn">Upload Full-Res Files →</button>
+
+          <div id="drop-progress-wrap" style="display:none;margin-top:16px;">
+            <div style="background:#e4dfd3;border:2px solid #0d0d0d;height:18px;width:100%;">
+              <div id="drop-progress-bar" style="background:#c1121f;height:100%;width:0%;transition:width 0.15s;"></div>
+            </div>
+            <p id="drop-status" style="font-family:Menlo,monospace;font-size:13px;margin-top:8px;"></p>
+          </div>
+        </form>
+
+        <div id="drop-done" class="callout" style="display:none;">
+          <strong>Received full-res.</strong> Landed cleanly on the Good Life CA desk. Receipt(s): <code id="drop-receipt"></code>. Drop another clip anytime or close this tab.
+        </div>
       </div>
 
       <script>
@@ -1310,10 +1350,15 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
         const params = new URLSearchParams(window.location.search);
         const token = (params.get('t') || '').trim();
         const lockedEl = document.getElementById('drop-locked');
+        const roomEl = document.getElementById('drop-room');
         const formEl = document.getElementById('drop-form');
         const titleEl = document.getElementById('drop-title');
         const maxMbEl = document.getElementById('drop-max-mb');
+        const promptsBox = document.getElementById('drop-prompts-box');
+        const promptsList = document.getElementById('drop-prompts-list');
         const fileEl = document.getElementById('drop-file');
+        const creditEl = document.getElementById('drop-credit');
+        const permEl = document.getElementById('drop-permission');
         const notesEl = document.getElementById('drop-notes');
         const btnEl = document.getElementById('drop-btn');
         const progWrap = document.getElementById('drop-progress-wrap');
@@ -1335,76 +1380,96 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
               return;
             }
             if (info.subject) {
-              titleEl.textContent = 'Direct HQ Drop — ' + info.subject;
+              titleEl.textContent = 'Direct HQ Drop - ' + info.subject;
+              creditEl.value = info.subject;
             }
-            if (info.max_mb) {
-              maxMbEl.textContent = String(info.max_mb);
+            if (info.max_mb) maxMbEl.textContent = String(info.max_mb);
+            if (Array.isArray(info.prompts) && info.prompts.length) {
+              promptsList.innerHTML = '';
+              info.prompts.forEach(q => {
+                const li = document.createElement('li');
+                li.textContent = q;
+                li.style.marginBottom = '6px';
+                promptsList.appendChild(li);
+              });
+              promptsBox.style.display = 'block';
             }
-            formEl.style.display = 'block';
+            roomEl.style.display = 'block';
           })
-          .catch(() => {
-            lockedEl.style.display = 'block';
-          });
+          .catch(() => { lockedEl.style.display = 'block'; });
 
-        formEl.addEventListener('submit', async function(e) {
-          e.preventDefault();
-          const file = fileEl.files && fileEl.files[0];
-          if (!file) return;
+        async function uploadSingleFile(file, labelPrefix) {
+          const initResp = await fetch(API_BASE + '/api/v1/drop/init', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'X-Drop-Token': token },
+            body: JSON.stringify({
+              filename: file.name || 'voice-note.webm',
+              total_bytes: file.size,
+              notes: notesEl.value.trim(),
+              credit: creditEl.value.trim(),
+              permission: permEl.value
+            })
+          });
+          const initData = await initResp.json();
+          if (!initResp.ok || !initData.ok) throw new Error(initData.error || 'Could not start upload');
+
+          const chunkSize = initData.chunk_bytes || (8 * 1024 * 1024);
+          const uploadId = initData.upload_id;
+          let idx = 0;
+          for (let offset = 0; offset < file.size; offset += chunkSize) {
+            const slice = file.slice(offset, Math.min(offset + chunkSize, file.size));
+            let cData = null;
+            for (let attempt = 1; attempt <= 3; attempt++) {
+              try {
+                const cResp = await fetch(
+                  API_BASE + '/api/v1/drop/chunk?upload_id=' + encodeURIComponent(uploadId) + '&index=' + idx,
+                  {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/octet-stream', 'X-Drop-Token': token },
+                    body: slice
+                  }
+                );
+                cData = await cResp.json();
+                if (cResp.ok && cData && cData.ok) break;
+                if (attempt === 3) throw new Error((cData && cData.error) || 'Chunk upload failed');
+              } catch (err) {
+                if (attempt === 3) throw err;
+                await new Promise(r => setTimeout(r, 800 * attempt));
+              }
+            }
+            const pct = Math.min(100, Math.round((cData.received_bytes / file.size) * 100));
+            progBar.style.width = pct + '%';
+            statusEl.textContent = labelPrefix + 'Uploaded ' + (cData.received_bytes / (1024 * 1024)).toFixed(1) + ' MB / ' + (file.size / (1024 * 1024)).toFixed(1) + ' MB (' + pct + '%)';
+            idx += 1;
+          }
+          statusEl.textContent = labelPrefix + 'Verifying file integrity...';
+          const doneResp = await fetch(API_BASE + '/api/v1/drop/complete', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'X-Drop-Token': token },
+            body: JSON.stringify({ upload_id: uploadId })
+          });
+          const doneData = await doneResp.json();
+          if (!doneResp.ok || !doneData.ok) throw new Error(doneData.error || 'Finalizing upload failed');
+          return doneData.file_id;
+        }
+
+        async function runBatchUpload(files) {
+          if (!files || !files.length) return;
           btnEl.disabled = true;
           doneEl.style.display = 'none';
           progWrap.style.display = 'block';
           progBar.style.width = '0%';
-          statusEl.textContent = 'Starting full-res transfer...';
-
+          const receipts = [];
           try {
-            const initResp = await fetch(API_BASE + '/api/v1/drop/init', {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json', 'X-Drop-Token': token },
-              body: JSON.stringify({
-                filename: file.name,
-                total_bytes: file.size,
-                notes: notesEl.value.trim()
-              })
-            });
-            const initData = await initResp.json();
-            if (!initResp.ok || !initData.ok) {
-              throw new Error(initData.error || 'Could not start upload');
-            }
-            const chunkSize = initData.chunk_bytes || (16 * 1024 * 1024);
-            const uploadId = initData.upload_id;
-            let idx = 0;
-            for (let offset = 0; offset < file.size; offset += chunkSize) {
-              const slice = file.slice(offset, Math.min(offset + chunkSize, file.size));
-              const cResp = await fetch(
-                API_BASE + '/api/v1/drop/chunk?upload_id=' + encodeURIComponent(uploadId) + '&index=' + idx,
-                {
-                  method: 'POST',
-                  headers: { 'Content-Type': 'application/octet-stream', 'X-Drop-Token': token },
-                  body: slice
-                }
-              );
-              const cData = await cResp.json();
-              if (!cResp.ok || !cData.ok) {
-                throw new Error(cData.error || 'Chunk upload failed');
-              }
-              const pct = Math.min(100, Math.round((cData.received_bytes / file.size) * 100));
-              progBar.style.width = pct + '%';
-              statusEl.textContent = 'Uploaded ' + (cData.received_bytes / (1024 * 1024)).toFixed(1) + ' MB / ' + (file.size / (1024 * 1024)).toFixed(1) + ' MB (' + pct + '%)';
-              idx += 1;
-            }
-            statusEl.textContent = 'Verifying file integrity...';
-            const doneResp = await fetch(API_BASE + '/api/v1/drop/complete', {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json', 'X-Drop-Token': token },
-              body: JSON.stringify({ upload_id: uploadId })
-            });
-            const doneData = await doneResp.json();
-            if (!doneResp.ok || !doneData.ok) {
-              throw new Error(doneData.error || 'Finalizing upload failed');
+            for (let i = 0; i < files.length; i++) {
+              const prefix = files.length > 1 ? ('[' + (i + 1) + '/' + files.length + '] ') : '';
+              statusEl.textContent = prefix + 'Starting full-res transfer...';
+              const fid = await uploadSingleFile(files[i], prefix);
+              receipts.push(fid);
             }
             progBar.style.width = '100%';
-            statusEl.textContent = 'Done — original quality preserved.';
-            receiptEl.textContent = doneData.file_id;
+            statusEl.textContent = 'Done - original quality preserved.';
+            receiptEl.textContent = receipts.join(', ');
             doneEl.style.display = 'block';
             fileEl.value = '';
           } catch (err) {
@@ -1412,7 +1477,61 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           } finally {
             btnEl.disabled = false;
           }
+        }
+
+        formEl.addEventListener('submit', function(e) {
+          e.preventDefault();
+          runBatchUpload(Array.from(fileEl.files || []));
         });
+
+        // One-tap in-browser voice note recorder (iOS Safari + Chrome)
+        const recBox = document.getElementById('voice-recorder-box');
+        const startBtn = document.getElementById('rec-start-btn');
+        const stopBtn = document.getElementById('rec-stop-btn');
+        const timerEl = document.getElementById('rec-timer');
+        const previewWrap = document.getElementById('rec-preview-wrap');
+        const audioEl = document.getElementById('rec-audio');
+        const recUploadBtn = document.getElementById('rec-upload-btn');
+        if (!navigator.mediaDevices || !window.MediaRecorder) {
+          recBox.style.display = 'none';
+        } else {
+          let recorder = null, chunks = [], timerId = null, secs = 0, recordedFile = null;
+          startBtn.addEventListener('click', async function() {
+            try {
+              const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+              const mime = MediaRecorder.isTypeSupported('audio/mp4') ? 'audio/mp4' : 'audio/webm';
+              const ext = mime === 'audio/mp4' ? '.m4a' : '.webm';
+              chunks = [];
+              secs = 0;
+              recorder = new MediaRecorder(stream, { mimeType: mime, audioBitsPerSecond: 128000 });
+              recorder.ondataavailable = ev => { if (ev.data && ev.data.size) chunks.push(ev.data); };
+              recorder.onstop = () => {
+                stream.getTracks().forEach(t => t.stop());
+                clearInterval(timerId);
+                const blob = new Blob(chunks, { type: mime });
+                recordedFile = new File([blob], 'voice-note-' + Date.now() + ext, { type: mime });
+                audioEl.src = URL.createObjectURL(blob);
+                previewWrap.style.display = 'block';
+                startBtn.style.display = 'inline-block';
+                stopBtn.style.display = 'none';
+              };
+              recorder.start();
+              startBtn.style.display = 'none';
+              stopBtn.style.display = 'inline-block';
+              previewWrap.style.display = 'none';
+              timerEl.textContent = '0:00';
+              timerId = setInterval(() => {
+                secs += 1;
+                timerEl.textContent = Math.floor(secs / 60) + ':' + String(secs % 60).padStart(2, '0');
+              }, 1000);
+            } catch (err) {
+              statusEl.textContent = 'Mic permission needed to record here (or use Option B below).';
+              progWrap.style.display = 'block';
+            }
+          });
+          stopBtn.addEventListener('click', function() { if (recorder && recorder.state !== 'inactive') recorder.stop(); });
+          recUploadBtn.addEventListener('click', function() { if (recordedFile) runBatchUpload([recordedFile]); });
+        }
       })();
       </script>
     </article>
