@@ -1373,7 +1373,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           return;
         }
 
-        fetch(API_BASE + '/api/v1/drop/info', {{headers: {{'X-Drop-Token': token}}}})
+        fetch(API_BASE + '/api/v1/drop/info', {headers: {'X-Drop-Token': token}})
           .then(r => r.json())
           .then(info => {
             if (!info || !info.ok) {
@@ -1400,6 +1400,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
           .catch(() => { lockedEl.style.display = 'block'; });
 
         async function uploadSingleFile(file, labelPrefix) {
+          if (!permEl.value) throw new Error('Choose how we may use this material before uploading.');
           const initResp = await fetch(API_BASE + '/api/v1/drop/init', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'X-Drop-Token': token },
