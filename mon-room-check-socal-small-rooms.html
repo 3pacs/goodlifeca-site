@@ -1298,6 +1298,225 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .shop-details summary { font-size: .94rem; min-height: 44px; }
 }
 @media(max-width:360px) { .shop-card { grid-template-columns: 90px minmax(0,1fr); column-gap: 12px; padding: 14px 12px; } }
+
+/* === GOOD LIFE CA OBSIDIAN DARK MODE (2026-12-08) === */
+:root {
+  --bg: #0c0c0d;
+  --paper: #141417;
+  --paper-hi: #1b1b20;
+  --ink: #f4f1ea;
+  --muted: #a8a399;
+  --rule: #2a2a31;
+  --accent: #ff5a1f;
+  --accent-dark: #ff7a45;
+  --accent-red: #e63946;
+}
+body {
+  background: var(--bg);
+  background-image: radial-gradient(ellipse 85% 36% at 50% 0%, rgba(255, 90, 31, 0.09), transparent 64%);
+  background-repeat: no-repeat;
+  color: var(--ink);
+}
+a { color: var(--accent-dark); }
+a:hover { color: #ff9c73; }
+.dateline-bar {
+  background: #060607;
+  color: #a8a399;
+  border-bottom: 1px solid #24242b;
+}
+header.masthead {
+  background: rgba(12, 12, 13, 0.96);
+  border-bottom: 2px solid #26262e;
+  backdrop-filter: blur(8px);
+}
+.brand img {
+  filter: invert(1) brightness(1.06);
+}
+nav.top-nav a { color: var(--ink); }
+nav.top-nav a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.nav-cta, nav.top-nav a.nav-cta {
+  background: var(--accent);
+  color: #0c0c0d !important;
+  border: 2px solid var(--accent);
+}
+.nav-cta:hover, nav.top-nav a.nav-cta:hover {
+  background: var(--ink);
+  color: #0c0c0d !important;
+  border-color: var(--ink);
+}
+.mobile-menu summary {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: #32323c;
+}
+.mobile-menu-panel {
+  background: #141417;
+  border-color: #32323c;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7);
+}
+.mobile-menu-panel a { color: var(--ink); border-bottom-color: #24242b; }
+.mobile-primary a { color: var(--ink); }
+.hero {
+  background: linear-gradient(145deg, #16161b 0%, #0f0f12 100%);
+  color: var(--ink);
+  border: 2px solid #2d2d36;
+  box-shadow: 6px 6px 0 var(--accent);
+}
+.hero .kicker { color: var(--accent); }
+.hero h1 a { color: #fff; }
+.hero h1 a:hover { color: var(--accent); }
+.hero p { color: #d4cfc4; }
+.hero-photo { border: 2px solid #2d2d36; background: #09090b; }
+.btn-zine {
+  background: var(--accent);
+  color: #0c0c0d;
+  border: 2px solid var(--accent);
+}
+.btn-zine:hover {
+  background: var(--ink);
+  color: #0c0c0d;
+  border-color: var(--ink);
+}
+.filter-bar { border-bottom-color: #26262e; }
+.filter-pill {
+  background: var(--paper);
+  color: #d6d1c4;
+  border: 1.5px solid #2e2e37;
+}
+.filter-pill:hover, .filter-pill.active {
+  background: var(--accent);
+  color: #0c0c0d;
+  border-color: var(--accent);
+}
+.card {
+  background: var(--paper);
+  border: 1.5px solid #282830;
+}
+.card:hover {
+  border-color: var(--accent);
+  box-shadow: 5px 5px 0 var(--accent);
+}
+.card-photo {
+  border-bottom: 1.5px solid #282830;
+  background: #09090b;
+}
+.card-kicker { color: var(--accent); }
+.card h2 a { color: var(--ink); }
+.card h2 a:hover { color: var(--accent-dark); }
+.card p { color: #bdb8ad; }
+.card-foot { border-top-color: #24242b; color: var(--muted); }
+article.post {
+  background: var(--paper);
+  border: 1.5px solid #282830;
+  box-shadow: 6px 6px 0 #050506;
+}
+article.post h1, article.post h2, article.post h3 { color: #fff; border-bottom-color: #282830; }
+article.post p, article.post li { color: #e2ddd2; }
+article.post hr { border-top-color: #282830; }
+article.post blockquote {
+  background: #101013;
+  color: var(--ink);
+  border-left: 4px solid var(--accent);
+}
+.meta { color: var(--muted); }
+.callout {
+  background: #101013;
+  color: var(--ink);
+  border: 1.5px solid #2d2d36;
+  border-left: 4px solid var(--accent);
+}
+.mid-dispatch-nudge {
+  background: #101013;
+  border: 1.5px solid #2d2d36;
+  color: var(--ink);
+}
+.mid-dispatch-nudge a { color: var(--accent); }
+.share-bar {
+  background: #101013;
+  border: 1.5px solid #2d2d36;
+  color: var(--ink);
+}
+.share-native-btn, .story-download {
+  background: var(--accent);
+  color: #0c0c0d;
+  border-color: var(--accent);
+}
+.share-native-btn:hover, .story-download:hover {
+  background: var(--ink);
+  color: #0c0c0d;
+  border-color: var(--ink);
+}
+.dispatch-box, .article-dispatch {
+  background: linear-gradient(145deg, #17171c 0%, #101013 100%);
+  color: var(--ink);
+  border: 2px solid #2d2d36;
+  box-shadow: 5px 5px 0 var(--accent);
+}
+.footer-dispatch {
+  background: #111114;
+  border-top: 2px solid #282830;
+  color: var(--ink);
+}
+footer.site-footer {
+  background: #08080a;
+  color: var(--muted);
+  border-top: 1px solid #24242b;
+}
+footer.site-footer a { color: var(--ink); }
+footer.site-footer a:hover { color: var(--accent); }
+.related-strip { border-top-color: #2a2a31; }
+.related-card {
+  background: #18181d;
+  border: 1.5px solid #2d2d36;
+}
+.related-card:hover {
+  border-color: var(--accent);
+  box-shadow: 4px 4px 0 var(--accent);
+}
+.related-card h3 a { color: var(--ink); }
+.show-list li { border-bottom-color: #26262e; }
+.show-btn-primary { background: var(--accent); color: #0c0c0d; border-color: var(--accent); }
+.show-btn-primary:hover { background: var(--ink); color: #0c0c0d; border-color: var(--ink); }
+.show-btn-secondary { background: #18181d; color: var(--ink); border-color: #34343f; }
+.show-btn-secondary:hover { background: var(--ink); color: #0c0c0d; border-color: var(--ink); }
+.shop-hero { border-bottom-color: #282830; }
+.shop-mark { background: #141417; border-color: #2d2d36; }
+.shop-mark img { filter: invert(1); }
+.shop-card { background: #141417; border-color: #2d2d36; }
+.shop-card img { background: #1c1c21; border-color: #2d2d36; }
+.shop-button { background: var(--accent); color: #0c0c0d; border-color: var(--accent); }
+.shop-button:hover { background: var(--ink); color: #0c0c0d; border-color: var(--ink); }
+.shop-details details { border-bottom-color: #2a2a31; }
+.nl-pane, .archive-card, .feature-card, .cut-card, .prompt-card {
+  background: #141417;
+  border-color: #2d2d36;
+  color: var(--ink);
+}
+.dispatch-form input[type="email"],
+.gl-form input[type="text"],
+.gl-form input[type="email"],
+.gl-form input[type="url"],
+.gl-form textarea,
+.gl-form select,
+.drop-card input,
+.drop-card textarea,
+.drop-card select {
+  background: #0b0b0e;
+  color: var(--ink);
+  border: 1.5px solid #32323c;
+}
+.dispatch-form button, .gl-form button {
+  background: var(--accent);
+  color: #0c0c0d;
+  border-color: var(--accent);
+}
+.dispatch-status.is-light-ok { color: #9ef0b5; }
+.dispatch-status.is-light-err { color: #ff9f87; }
+@media (max-width: 580px) {
+  .grid { border-top-color: #26262e; }
+  .card { background: transparent; border-bottom-color: #24242b; }
+  .card-photo { border: 1.5px solid #2d2d36; }
+}
 </style>
 </head>
 <body>
