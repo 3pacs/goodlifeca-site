@@ -1512,6 +1512,44 @@ footer.site-footer a:hover { color: var(--accent); }
 }
 .dispatch-status.is-light-ok { color: #9ef0b5; }
 .dispatch-status.is-light-err { color: #ff9f87; }
+.editorial-figure {
+  margin: 22px 0 26px;
+}
+.editorial-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1.5px solid #2d2d36;
+}
+.credit-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px solid #222229;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: #8c877d;
+}
+.credit-line--right {
+  justify-content: flex-end;
+}
+.credit-line a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+}
+.credit-line a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
 @media (max-width: 580px) {
   .grid { border-top-color: #26262e; }
   .card { background: transparent; border-bottom-color: #24242b; }
@@ -1558,7 +1596,7 @@ footer.site-footer a:hover { color: var(--accent); }
           <h1>The Unreal Rise of Casey Smiles</h1>
           <div class="meta">2026-12-06 · casey-smiles · surfer-girl · seedless · socal · interviews </div>
           <hr />
-          <figure style="margin:22px 0 26px"><img src="assets/features/casey-smiles-promo.jpg?v=riso3" alt="Casey Smiles wearing sunglasses and a striped shirt" width="1120" height="630" fetchpriority="high" style="display:block;width:100%;max-width:100%;height:auto;border:2px solid #2d2d36" /><figcaption style="font-size:12px;line-height:1.6;margin-top:7px;color:var(--muted)">Photo: <a href="https://www.instagram.com/garr.pics/" target="_blank" rel="noopener">@garr.pics</a> · Editorial treatment: Good Life CA</figcaption></figure>
+          <figure class="editorial-figure"><img src="assets/features/casey-smiles-promo.jpg?v=riso3" alt="Casey Smiles wearing sunglasses and a striped shirt" width="1120" height="630" fetchpriority="high" /><figcaption class="credit-line"><span>Photo: <a href="https://www.instagram.com/garr.pics/" target="_blank" rel="noopener">@garr.pics</a></span><span>Art Direction: Good Life CA</span></figcaption></figure>
           <p>When Casey Smiles was recording <strong>“California”</strong> with Jon Joseph, radio was already in his head. The reference points he named to Good Life CA were Third Eye Blind, Weezer, Everclear and Sublime, the records he grew up on.</p>
 <p>“I had a vision it was going to radio as we were recording it,” Casey told us by email. In his December 4 reply, he said the song had been played on KROQ for two weeks running. “Pretty wild.”</p><div class="mid-dispatch-nudge no-print"><span>Want SoCal shows &amp; grants every Thursday?</span><a href="#article-dispatch">Jump to Weekly Dispatch ↓</a></div>
 <p>There&#x27;s a writing shift behind the solo project, too. Asked what changed from Seedless to Casey Smiles, he described drawing more directly from his own experiences and a wider range of music, old and new.</p>

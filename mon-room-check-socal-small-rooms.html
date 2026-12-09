@@ -1512,6 +1512,44 @@ footer.site-footer a:hover { color: var(--accent); }
 }
 .dispatch-status.is-light-ok { color: #9ef0b5; }
 .dispatch-status.is-light-err { color: #ff9f87; }
+.editorial-figure {
+  margin: 22px 0 26px;
+}
+.editorial-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1.5px solid #2d2d36;
+}
+.credit-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px solid #222229;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: #8c877d;
+}
+.credit-line--right {
+  justify-content: flex-end;
+}
+.credit-line a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+}
+.credit-line a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
 @media (max-width: 580px) {
   .grid { border-top-color: #26262e; }
   .card { background: transparent; border-bottom-color: #24242b; }
@@ -1558,7 +1596,7 @@ footer.site-footer a:hover { color: var(--accent); }
           <h1>Small rooms beat festival lawns</h1>
           <div class="meta">2026-12-01 · room-check · venues · costa-mesa · san-diego · live-music </div>
           <hr />
-          <figure style="margin:22px 0 26px"><img src="assets/editorial/bespoke-socal-shows-stage.webp?v=riso1" alt="Dynamic stage microphone on an intimate wooden club stage before doors" width="960" height="540" fetchpriority="high" style="display:block;width:100%;max-width:100%;height:auto;border:2px solid #2d2d36" /><figcaption style="font-size:12px;line-height:1.6;margin-top:7px;color:var(--muted)">Editorial artwork: Good Life CA</figcaption></figure>
+          <figure class="editorial-figure"><img src="assets/editorial/bespoke-socal-shows-stage.webp?v=riso1" alt="Dynamic stage microphone on an intimate wooden club stage before doors" width="960" height="540" fetchpriority="high" /><figcaption class="credit-line credit-line--right"><span>Artwork: Good Life CA</span></figcaption></figure>
           <p>Festivals pay the bills and make for great drone footage, but if you want to know what&#x27;s actually happening in Southern California music right now, skip the VIP tent and stand ten feet from the monitors in a 250-cap room.</p>
 <p>A quick Monday check-in on four rooms doing the real heavy lifting on the coast:</p><div class="mid-dispatch-nudge no-print"><span>Want SoCal shows &amp; grants every Thursday?</span><a href="#article-dispatch">Jump to Weekly Dispatch ↓</a></div>
 <ul>

@@ -1512,6 +1512,44 @@ footer.site-footer a:hover { color: var(--accent); }
 }
 .dispatch-status.is-light-ok { color: #9ef0b5; }
 .dispatch-status.is-light-err { color: #ff9f87; }
+.editorial-figure {
+  margin: 22px 0 26px;
+}
+.editorial-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1.5px solid #2d2d36;
+}
+.credit-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px solid #222229;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: #8c877d;
+}
+.credit-line--right {
+  justify-content: flex-end;
+}
+.credit-line a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+}
+.credit-line a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
 @media (max-width: 580px) {
   .grid { border-top-color: #26262e; }
   .card { background: transparent; border-bottom-color: #24242b; }
@@ -1558,7 +1596,7 @@ footer.site-footer a:hover { color: var(--accent); }
           <h1>San Diego Funding Closes December 14</h1>
           <div class="meta">2026-12-07 · san-diego · grants · musicians · opportunities · socal </div>
           <hr />
-          <figure style="margin:22px 0 26px"><img src="assets/editorial/bespoke-grants-console.webp?v=riso1" alt="Analog studio mixing console faders and warm backlit VU meter" width="960" height="540" fetchpriority="high" style="display:block;width:100%;max-width:100%;height:auto;border:2px solid #2d2d36" /><figcaption style="font-size:12px;line-height:1.6;margin-top:7px;color:var(--muted)">Editorial artwork: Good Life CA</figcaption></figure>
+          <figure class="editorial-figure"><img src="assets/editorial/bespoke-grants-console.webp?v=riso1" alt="Analog studio mixing console faders and warm backlit VU meter" width="960" height="540" fetchpriority="high" /><figcaption class="credit-line credit-line--right"><span>Artwork: Good Life CA</span></figcaption></figure>
           <p>San Diego&#x27;s FY2028 arts-funding round has two open routes with the same deadline: <strong>December 14, 2026, at 8:59 p.m. PST</strong>.</p>
 <p><strong>Creative Communities San Diego (CCSD)</strong> funds eligible arts and cultural projects benefiting the city. Its general eligibility calls for qualifying 501(c)(3) or 501(c)(6) tax-exempt status, or an eligible fiscal sponsor. This is not a blanket personal grant for anyone who plays music.</p><div class="mid-dispatch-nudge no-print"><span>Want SoCal shows &amp; grants every Thursday?</span><a href="#article-dispatch">Jump to Weekly Dispatch ↓</a></div>
 <p>The <strong>Organizational Support Program (OSP)</strong> is the general-operating-support route for qualifying nonprofit arts and cultural organizations based in the city.</p>
