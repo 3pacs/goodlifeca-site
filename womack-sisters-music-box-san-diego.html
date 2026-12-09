@@ -1550,6 +1550,53 @@ footer.site-footer a:hover { color: var(--accent); }
   color: var(--accent);
   text-decoration: none;
 }
+.byline-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 10px 0 18px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.byline-author {
+  color: var(--ink);
+  font-weight: 700;
+}
+.byline-dot {
+  color: var(--accent);
+  font-weight: 800;
+}
+.byline-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.byline-tag {
+  border: 1px solid #2d2d36;
+  background: #101013;
+  color: #a8a399;
+  padding: 2px 7px;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+}
+.editorial-footnote {
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid #26262e;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: #8c877d;
+}
+.editorial-footnote strong {
+  color: var(--ink);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 @media (max-width: 580px) {
   .grid { border-top-color: #26262e; }
   .card { background: transparent; border-bottom-color: #24242b; }
@@ -1594,14 +1641,20 @@ footer.site-footer a:hover { color: var(--accent); }
         <article class="post">
           <div class="kicker">Fresh Off the Coast</div>
           <h1>The Womack Sisters Hit San Diego Tuesday</h1>
-          <div class="meta">2026-12-08 · the-womack-sisters · the-emkays · music-box · san-diego · soul · socal </div>
+          <div class="byline-bar">
+            <span class="byline-author">By Goldy</span>
+            <span class="byline-dot">·</span>
+            <span>Dec 8, 2026</span>
+            <span class="byline-tags"><span class="byline-tag">the womack sisters</span><span class="byline-tag">the emkays</span><span class="byline-tag">music box</span></span>
+
+          </div>
           <hr />
           <p><strong>The Womack Sisters</strong> bring their self-titled record to <strong>Music Box, San Diego, on Tuesday, December 8</strong>, with <strong>The Emkays</strong>. The <a href="https://musicboxsd.com/event/14280444/the-womack-sisters-the-emkays/" target="_blank" rel="noopener">official event page</a> links to ticketing; check that listing for current availability.</p>
 <p>Music Box lists <strong>doors at 7 p.m., music at 8 p.m., all ages</strong>. Recheck the <a href="https://musicboxsd.com/event/14280444/the-womack-sisters-the-emkays/" target="_blank" rel="noopener">official event page</a> before heading down.</p><div class="mid-dispatch-nudge no-print"><span>Want SoCal shows &amp; grants every Thursday?</span><a href="#article-dispatch">Jump to Weekly Dispatch ↓</a></div>
 <h2>Start With The Record</h2>
 <p>Their self-titled album came out <strong>August 14, 2026</strong>, and is available on <a href="https://thewomacksisters.bandcamp.com/album/the-womack-sisters" target="_blank" rel="noopener">the group&#x27;s official Bandcamp</a>. The track list includes “Chauffeur,” “Monster” and “My Sisters and Me.” Start there before the show.</p>
 <p><a href="https://daptonerecords.com/artists/the-womack-sisters/" target="_blank" rel="noopener">Daptone&#x27;s artist page</a> identifies the trio as Kucha, Zeimani and BG Womack and also lists the San Diego date. The Emkays open the Music Box bill; their <a href="https://musicboxsd.com/event/14280444/the-womack-sisters-the-emkays/" target="_blank" rel="noopener">official venue profile</a> identifies Alec Kersenboom and Anthony Masino.</p>
-<p><em>This is a sourced show/listening preview, not an eyewitness review or interview. Venue, label and artist release pages checked December 8, 2026. Check the venue link for current ticket availability.</em></p>
+<aside class="editorial-footnote">This is a sourced show/listening preview, not an eyewitness review or interview. Venue, label and artist release pages checked December 8, 2026. Check the venue link for current ticket availability.</aside>
           <div class="share-bar">
             <span>PASS THIS TO THE CREW OR TAG @thegoodlifepub:</span>
             <div class="share-actions">

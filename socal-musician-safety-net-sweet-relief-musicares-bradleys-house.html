@@ -1550,6 +1550,53 @@ footer.site-footer a:hover { color: var(--accent); }
   color: var(--accent);
   text-decoration: none;
 }
+.byline-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 10px 0 18px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.byline-author {
+  color: var(--ink);
+  font-weight: 700;
+}
+.byline-dot {
+  color: var(--accent);
+  font-weight: 800;
+}
+.byline-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.byline-tag {
+  border: 1px solid #2d2d36;
+  background: #101013;
+  color: #a8a399;
+  padding: 2px 7px;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+}
+.editorial-footnote {
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid #26262e;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: #8c877d;
+}
+.editorial-footnote strong {
+  color: var(--ink);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 @media (max-width: 580px) {
   .grid { border-top-color: #26262e; }
   .card { background: transparent; border-bottom-color: #24242b; }
@@ -1594,7 +1641,13 @@ footer.site-footer a:hover { color: var(--accent); }
         <article class="post">
           <div class="kicker">The Builders</div>
           <h1>Music Workers: Start Here For Help</h1>
-          <div class="meta">2026-12-08 · sweet-relief · musicares · nowell-family-foundation · grants · musicians · socal </div>
+          <div class="byline-bar">
+            <span class="byline-author">By Goldy</span>
+            <span class="byline-dot">·</span>
+            <span>Dec 8, 2026</span>
+            <span class="byline-tags"><span class="byline-tag">sweet relief</span><span class="byline-tag">musicares</span><span class="byline-tag">nowell family foundation</span></span>
+
+          </div>
           <hr />
           <figure class="editorial-figure"><img src="assets/editorial/bespoke-safety-net-amp.webp?v=riso1" alt="Road-worn vintage tube amplifier with glowing crimson pilot lamp in darkroom light" width="960" height="540" fetchpriority="high" /><figcaption class="credit-line credit-line--right"><span>Artwork: Good Life CA</span></figcaption></figure>
           <p>When illness, lost work or recovery needs interrupt your music work, knowing where to start is useful. These organizations offer different kinds of support; read the current requirements before applying.</p>
@@ -1607,7 +1660,7 @@ footer.site-footer a:hover { color: var(--accent); }
 <h2>The Nowell Family Foundation</h2>
 <p>The <a href="https://thenowellfamilyfoundation.org/pages/nowellfamily" target="_blank" rel="noopener">foundation&#x27;s own program page</a> describes addiction recovery services and community support for musicians. This is a recovery-resource route, not a general rent-grant application. Ask the foundation about current availability, intake and what its programs can provide.</p>
 <p>Bookmark the official pages and share them with someone who needs the right starting point. Send personal financial or health information directly to the organization, not to our editorial inbox.</p>
-<p><em>Program pages checked December 7, 2026. Eligibility, available funding and service capacity are determined by each provider; this guide does not establish an individual&#x27;s eligibility.</em></p>
+<aside class="editorial-footnote">Program pages checked December 7, 2026. Eligibility, available funding and service capacity are determined by each provider; this guide does not establish an individual&#x27;s eligibility.</aside>
           <div class="share-bar">
             <span>PASS THIS TO THE CREW OR TAG @thegoodlifepub:</span>
             <div class="share-actions">

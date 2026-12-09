@@ -1550,6 +1550,53 @@ footer.site-footer a:hover { color: var(--accent); }
   color: var(--accent);
   text-decoration: none;
 }
+.byline-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 10px 0 18px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.byline-author {
+  color: var(--ink);
+  font-weight: 700;
+}
+.byline-dot {
+  color: var(--accent);
+  font-weight: 800;
+}
+.byline-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.byline-tag {
+  border: 1px solid #2d2d36;
+  background: #101013;
+  color: #a8a399;
+  padding: 2px 7px;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+}
+.editorial-footnote {
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid #26262e;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: #8c877d;
+}
+.editorial-footnote strong {
+  color: var(--ink);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 @media (max-width: 580px) {
   .grid { border-top-color: #26262e; }
   .card { background: transparent; border-bottom-color: #24242b; }
@@ -1594,7 +1641,13 @@ footer.site-footer a:hover { color: var(--accent); }
         <article class="post">
           <div class="kicker">5 Shows Worth Leaving the House For</div>
           <h1>Five shows worth getting out for</h1>
-          <div class="meta">2026-12-03 · socal-shows · live-music · san-diego · costa-mesa · orange-county </div>
+          <div class="byline-bar">
+            <span class="byline-author">By Goldy</span>
+            <span class="byline-dot">·</span>
+            <span>Dec 3, 2026</span>
+            <span class="byline-tags"><span class="byline-tag">socal shows</span><span class="byline-tag">live music</span><span class="byline-tag">san diego</span></span>
+
+          </div>
           <hr />
           <figure class="editorial-figure"><img src="assets/editorial/bespoke-socal-shows-stage.webp?v=riso1" alt="Dynamic stage microphone on an intimate wooden club stage before doors" width="960" height="540" fetchpriority="high" /><figcaption class="credit-line credit-line--right"><span>Artwork: Good Life CA</span></figcaption></figure>
           <p>Most show calendars dump 50 dates on you and leave you guessing. Here are the rooms actually worth the drive over the next few weeks—and a couple of early-2027 tickets to grab before they disappear.</p>

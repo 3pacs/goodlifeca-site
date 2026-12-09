@@ -1550,6 +1550,53 @@ footer.site-footer a:hover { color: var(--accent); }
   color: var(--accent);
   text-decoration: none;
 }
+.byline-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 10px 0 18px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.byline-author {
+  color: var(--ink);
+  font-weight: 700;
+}
+.byline-dot {
+  color: var(--accent);
+  font-weight: 800;
+}
+.byline-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.byline-tag {
+  border: 1px solid #2d2d36;
+  background: #101013;
+  color: #a8a399;
+  padding: 2px 7px;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+}
+.editorial-footnote {
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid #26262e;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: #8c877d;
+}
+.editorial-footnote strong {
+  color: var(--ink);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 @media (max-width: 580px) {
   .grid { border-top-color: #26262e; }
   .card { background: transparent; border-bottom-color: #24242b; }

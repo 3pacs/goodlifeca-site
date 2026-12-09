@@ -1550,6 +1550,53 @@ footer.site-footer a:hover { color: var(--accent); }
   color: var(--accent);
   text-decoration: none;
 }
+.byline-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 10px 0 18px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.byline-author {
+  color: var(--ink);
+  font-weight: 700;
+}
+.byline-dot {
+  color: var(--accent);
+  font-weight: 800;
+}
+.byline-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.byline-tag {
+  border: 1px solid #2d2d36;
+  background: #101013;
+  color: #a8a399;
+  padding: 2px 7px;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+}
+.editorial-footnote {
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid #26262e;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: #8c877d;
+}
+.editorial-footnote strong {
+  color: var(--ink);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 @media (max-width: 580px) {
   .grid { border-top-color: #26262e; }
   .card { background: transparent; border-bottom-color: #24242b; }
@@ -1594,7 +1641,13 @@ footer.site-footer a:hover { color: var(--accent); }
         <article class="post">
           <div class="kicker">The Crate</div>
           <h1>Wheeland Brothers: from surf to stage</h1>
-          <div class="meta">2026-12-02 · the-crate · san-clemente · surf-music · wheeland-brothers </div>
+          <div class="byline-bar">
+            <span class="byline-author">By Goldy</span>
+            <span class="byline-dot">·</span>
+            <span>Dec 2, 2026</span>
+            <span class="byline-tags"><span class="byline-tag">the crate</span><span class="byline-tag">san clemente</span><span class="byline-tag">surf music</span></span>
+
+          </div>
           <hr />
           <p>San Clemente has always had its own pace compared to Los Angeles or even central Orange County. Between the trail down to Trestles and the small shops along El Camino Real, the town&#x27;s music has never tried to sound like an industry showcase—it sounds like people who actually surfed before soundcheck.</p>
 <p><strong>Wheeland Brothers</strong> (<code>@wheelandbrothers</code>) have been carrying that exact torch for years—blending acoustic surf-rock, reggae bounce, and effortless storytelling without taking themselves too seriously.</p><div class="mid-dispatch-nudge no-print"><span>Want SoCal shows &amp; grants every Thursday?</span><a href="#article-dispatch">Jump to Weekly Dispatch ↓</a></div>

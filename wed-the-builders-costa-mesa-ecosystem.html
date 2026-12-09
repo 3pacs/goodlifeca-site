@@ -1550,6 +1550,53 @@ footer.site-footer a:hover { color: var(--accent); }
   color: var(--accent);
   text-decoration: none;
 }
+.byline-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 10px 0 18px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.byline-author {
+  color: var(--ink);
+  font-weight: 700;
+}
+.byline-dot {
+  color: var(--accent);
+  font-weight: 800;
+}
+.byline-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.byline-tag {
+  border: 1px solid #2d2d36;
+  background: #101013;
+  color: #a8a399;
+  padding: 2px 7px;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+}
+.editorial-footnote {
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid #26262e;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: #8c877d;
+}
+.editorial-footnote strong {
+  color: var(--ink);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 @media (max-width: 580px) {
   .grid { border-top-color: #26262e; }
   .card { background: transparent; border-bottom-color: #24242b; }
@@ -1594,7 +1641,13 @@ footer.site-footer a:hover { color: var(--accent); }
         <article class="post">
           <div class="kicker">The Builders</div>
           <h1>The builders behind the bands</h1>
-          <div class="meta">2026-12-03 · the-builders · costa-mesa · labels · surf · culture </div>
+          <div class="byline-bar">
+            <span class="byline-author">By Goldy</span>
+            <span class="byline-dot">·</span>
+            <span>Dec 3, 2026</span>
+            <span class="byline-tags"><span class="byline-tag">the builders</span><span class="byline-tag">costa mesa</span><span class="byline-tag">labels</span></span>
+
+          </div>
           <hr />
           <figure class="editorial-figure"><img src="assets/editorial/bespoke-builders-shaping-bay.webp?v=riso1" alt="Hand-shaped surfboard rail resting beside a raw cedar electric guitar in a coastal workshop" width="960" height="540" fetchpriority="high" /><figcaption class="credit-line credit-line--right"><span>Artwork: Good Life CA</span></figcaption></figure>
           <p>Bands get the festival billing, but a real music scene only lasts when there&#x27;s an ecosystem of stubborn, independent companies around it—the people shaping the boards, pressing the vinyl, drawing the flyers, and funding the records.</p>

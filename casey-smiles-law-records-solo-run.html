@@ -1550,6 +1550,53 @@ footer.site-footer a:hover { color: var(--accent); }
   color: var(--accent);
   text-decoration: none;
 }
+.byline-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 10px 0 18px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.byline-author {
+  color: var(--ink);
+  font-weight: 700;
+}
+.byline-dot {
+  color: var(--accent);
+  font-weight: 800;
+}
+.byline-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.byline-tag {
+  border: 1px solid #2d2d36;
+  background: #101013;
+  color: #a8a399;
+  padding: 2px 7px;
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+}
+.editorial-footnote {
+  margin-top: 26px;
+  padding-top: 12px;
+  border-top: 1px solid #26262e;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  line-height: 1.55;
+  color: #8c877d;
+}
+.editorial-footnote strong {
+  color: var(--ink);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
 @media (max-width: 580px) {
   .grid { border-top-color: #26262e; }
   .card { background: transparent; border-bottom-color: #24242b; }
@@ -1594,7 +1641,13 @@ footer.site-footer a:hover { color: var(--accent); }
         <article class="post">
           <div class="kicker">Fresh Off the Coast</div>
           <h1>The Unreal Rise of Casey Smiles</h1>
-          <div class="meta">2026-12-06 · casey-smiles · surfer-girl · seedless · socal · interviews </div>
+          <div class="byline-bar">
+            <span class="byline-author">By Goldy</span>
+            <span class="byline-dot">·</span>
+            <span>Dec 6, 2026</span>
+            <span class="byline-tags"><span class="byline-tag">casey smiles</span><span class="byline-tag">surfer girl</span><span class="byline-tag">seedless</span></span>
+
+          </div>
           <hr />
           <figure class="editorial-figure"><img src="assets/features/casey-smiles-promo.jpg?v=riso3" alt="Casey Smiles wearing sunglasses and a striped shirt" width="1120" height="630" fetchpriority="high" /><figcaption class="credit-line"><span>Photo: <a href="https://www.instagram.com/garr.pics/" target="_blank" rel="noopener">@garr.pics</a></span><span>Art Direction: Good Life CA</span></figcaption></figure>
           <p>When Casey Smiles was recording <strong>“California”</strong> with Jon Joseph, radio was already in his head. The reference points he named to Good Life CA were Third Eye Blind, Weezer, Everclear and Sublime, the records he grew up on.</p>
@@ -1606,7 +1659,7 @@ footer.site-footer a:hover { color: var(--accent); }
 <p>Casey confirmed <strong>January 1, 2027</strong> for the Surfer Girl collaboration, describing the blend as Jack Johnson and Bruno Mars filtered through Surfer Girl&#x27;s production.</p>
 <p>He also pointed to more collaborations, more releases and a California tour in January. Specific tour stops weren&#x27;t supplied in the reply, so we&#x27;re leaving those for an announced itinerary.</p>
 <p><a href="https://caseysmilesmusic.com/" target="_blank" rel="noopener">Find Casey&#x27;s music and official updates</a>.</p>
-<p><em>Reporting: Goldy. Casey Sullivan answered by email and gave permission to quote his reply. Interview received December 4, 2026.</em></p>
+<aside class="editorial-footnote"><strong>Note:</strong> Interview conducted via email, December 4, 2026.</aside>
           <div class="share-bar">
             <span>PASS THIS TO THE CREW OR TAG @thegoodlifepub:</span>
             <div class="share-actions">
