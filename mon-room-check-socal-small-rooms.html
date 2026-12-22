@@ -1911,7 +1911,8 @@ footer.site-footer a:hover { color: var(--accent); }
           if (u.hostname.toLowerCase() === host.toLowerCase()) return;
           var dh = u.hostname.toLowerCase();
           var cat = 'outbound';
-          if (/spotify|youtube|youtu\.be|bandcamp|apple\.com|soundcloud/i.test(dh)) cat = 'listen';
+          if (a.classList.contains('show-btn-primary')) cat = 'tickets';
+          else if (/spotify|youtube|youtu\.be|bandcamp|apple\.com|soundcloud/i.test(dh)) cat = 'listen';
           else if (/instagram|facebook|tiktok|x\.com|twitter/i.test(dh)) cat = 'social';
           else if (/ticket|dice\.fm|eventbrite|axs\.com|seetickets|tixr|wayfarer|observatory|bellyup|holdingcompany|musicbox/i.test(dh)) cat = 'tickets';
           else if ((window.location.pathname || '').indexOf('directory') !== -1) cat = 'directory';

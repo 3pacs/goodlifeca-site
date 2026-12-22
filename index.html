@@ -1743,7 +1743,7 @@ footer.site-footer a:hover { color: var(--accent); }
 
                 <div class="card-kicker">Builders</div>
                 <h2><a href="santa-ana-artist-grants-dec-2026.html">Santa Ana Grants: More Time to Build</a></h2>
-                <p>A December 16 session reopens the practical path to applying. Musicians get five samples, and the portal now gives projects until June 1, 2028.</p>
+                <p>The December 16 briefing has passed; prior attendance is required. Eligible applicants have until January 18, 2027, to apply.</p>
               </div>
               <div class="card-foot">
                 <span>2026-12-11</span>
@@ -2028,7 +2028,8 @@ footer.site-footer a:hover { color: var(--accent); }
           if (u.hostname.toLowerCase() === host.toLowerCase()) return;
           var dh = u.hostname.toLowerCase();
           var cat = 'outbound';
-          if (/spotify|youtube|youtu\.be|bandcamp|apple\.com|soundcloud/i.test(dh)) cat = 'listen';
+          if (a.classList.contains('show-btn-primary')) cat = 'tickets';
+          else if (/spotify|youtube|youtu\.be|bandcamp|apple\.com|soundcloud/i.test(dh)) cat = 'listen';
           else if (/instagram|facebook|tiktok|x\.com|twitter/i.test(dh)) cat = 'social';
           else if (/ticket|dice\.fm|eventbrite|axs\.com|seetickets|tixr|wayfarer|observatory|bellyup|holdingcompany|musicbox/i.test(dh)) cat = 'tickets';
           else if ((window.location.pathname || '').indexOf('directory') !== -1) cat = 'directory';
