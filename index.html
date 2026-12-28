@@ -1653,7 +1653,19 @@ footer.site-footer a:hover { color: var(--accent); }
             <img class="hero-photo" style="object-position:50% 15%" src="assets/features/casey-smiles-promo.jpg" alt="Casey Smiles wearing sunglasses and a striped shirt" />
           </div>
         </section>
-        <div class="filter-bar"><button class="filter-pill active" aria-pressed="true" data-col="ALL">Latest</button><button class="filter-pill" aria-pressed="false" data-col="OPPORTUNITIES">Opportunities</button><button class="filter-pill" aria-pressed="false" data-col="The Crate">The Crate</button><button class="filter-pill" aria-pressed="false" data-col="The Room Check">Rooms</button><button class="filter-pill" aria-pressed="false" data-col="The Builders">Builders</button><button class="filter-pill" aria-pressed="false" data-col="Fresh Off the Coast">New music</button><button class="filter-pill" aria-pressed="false" data-col="Lineage &amp; Liner Notes">Lineage</button></div><section class="grid">
+        <div class="filter-bar"><button class="filter-pill active" aria-pressed="true" data-col="ALL">Latest</button><button class="filter-pill" aria-pressed="false" data-col="OPPORTUNITIES">Opportunities</button><button class="filter-pill" aria-pressed="false" data-col="Show Guide">Show Guide</button><button class="filter-pill" aria-pressed="false" data-col="The Crate">The Crate</button><button class="filter-pill" aria-pressed="false" data-col="The Room Check">Rooms</button><button class="filter-pill" aria-pressed="false" data-col="The Builders">Builders</button><button class="filter-pill" aria-pressed="false" data-col="Fresh Off the Coast">New music</button><button class="filter-pill" aria-pressed="false" data-col="Lineage &amp; Liner Notes">Lineage</button></div><section class="grid">
+            <div class="card" data-col="Show Guide" data-opp="0">
+              <div>
+
+                <div class="card-kicker">Show Guide</div>
+                <h2><a href="three-ways-to-ring-in-2027.html">Three New Year’s Eve gigs worth planning around</a></h2>
+                <p>Thursday, December 31, 2026 · A funk band upstairs in Laguna, two guitarists in San Juan and an Orange County reason to drive to Del Mar.</p>
+              </div>
+              <div class="card-foot">
+                <span>2026-12-28</span>
+
+              </div>
+            </div>
             <div class="card" data-col="The Crate" data-opp="0">
               <div>
                 <img class="card-photo" loading="lazy" style="object-position:50% 25%" src="assets/features/rand-foster-brett-bixby-pollstar.webp?v=riso3" alt="Rand Foster standing among record bins at Fingerprints&#x27; former downtown shop, in a portrait published by Pollstar in 2019" />
@@ -1839,6 +1851,9 @@ footer.site-footer a:hover { color: var(--accent); }
               c.style.display = show ? '' : 'none';
               if (show) visibleCount += 1;
             });
+            document.querySelectorAll('#shows-list .agenda-day').forEach(function(day) {{
+              day.hidden = !Array.from(day.querySelectorAll('li[data-region]')).some(function(row) {{return row.style.display !== 'none'}});
+            }});
             if (empty) empty.style.display = visibleCount === 0 ? 'block' : 'none';
           }));
         })();
